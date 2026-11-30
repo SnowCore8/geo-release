@@ -1,0 +1,3137 @@
+{
+  "schema": 5,
+  "unified_sorting": {
+    "stats": {
+      "candidates": 126864,
+      "cn_kept": 105503,
+      "gfw_kept": 4360,
+      "non_kept": 22208,
+      "moved_cn_to_gfw": 42,
+      "moved_non_to_gfw": 1303,
+      "moved_cn_to_non": 0,
+      "moved_non_to_cn": 734,
+      "hard_vetoed": 1317,
+      "gated": 0,
+      "conflicts": 1,
+      "unknown": 0
+    },
+    "moved_sample": [
+      {
+        "value": "10musume.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "1337x.to",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "141jj.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "18comic.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "18comic.vip",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "18mh.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "1lib.sk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "1pondo.tv",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "21vbluecloud.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "21vbluecloud.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "265.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "2mdn-cn.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "2mdn.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "4008-517-517.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "466453.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "51papaya.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "5278.cc",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "6park.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "6parkbbs.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "6parknews.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "881903.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "91cy.app",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "91porny.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "99thz.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "9news.com.au",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "a2z.org.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aa77kk.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aadrm.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aave.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "abc.xyz",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aboluowang.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aboutamazon.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "accdn.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "accountkit.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "acer.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "acs.org",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "adcommerce.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "adguard-vpn.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "adidas.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "adidas.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "adidasspecialtysports.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "admob-cn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "admob.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "adobedc.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "ads-twitter.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "adsense.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "adult-sex-games.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "advertisercommunity.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aerogard.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "age.tv",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "agedm.app",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "agefans.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "ai.studio",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "airbnb.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "airitilibrary.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "airwick.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "akamai.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "akamaihd.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "akcdn.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "akiba-online.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "alexafund.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "alexafund.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "alibabacloud.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "alicloud.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aljazeera.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aljazeera.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "allfinegirls.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "alphabet.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "alphabet.net.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "alphassl.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "am730.com.hk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "amazon.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazon.co.jp",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "amazonaws.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonaws.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonbusiness.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonbusiness.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonchoice.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonchoice.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonchoices.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonchoices.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazoninspire.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazoninspire.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonlaunchpad.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonlaunchpad.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonlending.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonlumberyard.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonnow.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonnow.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonprimevideo.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonprimevideo.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonvideo.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "amazonwebservices.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonwebservices.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonworkdocs.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amazonworkdocs.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "amd.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "ameblo.jp",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "amplifi.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "ampproject.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "amzndns-cn.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "android.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "androidify.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "andygod.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "anfutong.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "anfutong.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "anthropic.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "anysex.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ao3.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aomedia.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "aoruszone.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "api.ai",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "apigee.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "apihub-internal.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apkcombo.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "apkmirror.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "apkpure.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "apkpure.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "app-analytics-services.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "app-measurement-cn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "app-measurement.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "app-store.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appforebay.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appldnld.apple.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-appstore.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-dns.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-dns.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-ibooks.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-icloud.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-itunes.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-maps.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-pay.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-store.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple-store.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "apple.xn--fiqs8s",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appleappstore.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applecare.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applecenter.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applecenter.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applecomputer.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applecomputer.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appledaily.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "appledaily.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "appledns.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appledns.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appleicloud.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applemusic.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applepaycash.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applepaycash.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applepaysupplies.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applepaysupplies.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applesiri.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applestore.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applestore.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applestore.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appletv.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appletv4.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appletv4.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "applewatch.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appserviceenvironment.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "appspot.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "appsto.re",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "appstoreapple.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aptdn.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aptoide.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive-it.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.fo",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.is",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.li",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.md",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.ph",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.today",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archive.vn",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archiveofourown.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "archiveofourown.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "arena.ai",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "arphic.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "artstation.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "as.mr",
+        "from": "cn",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "asfiovnxocqpcry.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "asiansexdiary.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "asmr.gay",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "assoc-amazon.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "asus.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "atnext.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "att.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "attcorp.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "autodraw.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "av01.tv",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "avg.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "avgle.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "avstar4.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aws-border.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aws-icp-domain-manager.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "awsapps.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "awsapps.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "awsstatic.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "axios.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "azchcdnb.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdnc.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdnd.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdne.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdnf.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdni.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azchcdno.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azcrmc-test.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azcrmc.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azk8s.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aznbcontent.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "aztask.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-api.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-apihub.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-automation.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-connectedvehicles-stage.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-connectedvehicles.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-devices-provisioning.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-devices.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-1.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-10.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-2.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-3.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-4.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-5.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-6.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-7.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-8.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns-9.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-dns.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure-mobile.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azure.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azurecr-test.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azurecr.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azurehdinsight.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azureiotsuite.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azuremresolver.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azureprivatedns.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azurerms.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azuresandbox.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "azurewebsites.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "b-ok.cc",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "b2clogin.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "b3itech.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bad.news",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bahamut.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "band.us",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bandcamp.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bandwagonhost.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bangumi.tv",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bannedbook.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bastillepost.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bayvoice.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bbc.co.uk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bbc.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bbci.co.uk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "beats1.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beats1.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beats2.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beats4.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beatsbydre.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beatsbydre.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beatsep.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beatsmusic.wang",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beeg.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "behance.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "beibao.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "beibao.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bestbuy.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bestbuy.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bgm.tv",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bilinovel.com",
+        "from": "cn",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "binance.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "binance.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "binancezh.cc",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "binancezh.kim",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "binancezh.link",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bing.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bit.ly",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bitfinex.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bitget.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bitmex.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bitvise.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blacked.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blogblog.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blogger.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ae",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.al",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.am",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ba",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.be",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.bg",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ca",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ch",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.cl",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.co.uk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.ar",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.au",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.br",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.by",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.co",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.cy",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.ee",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.eg",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.es",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.mt",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.ng",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.tr",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.com.uy",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.cz",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.de",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.dk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.fi",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.fr",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.gr",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.hk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.hr",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.hu",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ie",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.in",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.is",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.it",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.jp",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.kr",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.li",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.lt",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.lu",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.md",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.mk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.mx",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.my",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.nl",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.no",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.pe",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.pt",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.qa",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ro",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ru",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.se",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.sg",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.si",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.sk",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.sn",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "blogspot.ug",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:loyalsoldier-gfw"
+      },
+      {
+        "value": "bloomberg.cn",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bloomberg.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blubrry.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "blueaggrestore.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bluearchive-cn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bmw.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bnbstatic.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bnext.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "book.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "booking.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "books.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bootstrapcdn.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bowenpress.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "boxun.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "boylove.cc",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "brave.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bravotube.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "brazzers.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bridgestone.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bridgestone.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "brill.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "broadpressinc.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "browser.events.data.msn.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "bsky.app",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bsky.network",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bsky.social",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "btdig.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "businessinsider.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "businesstoday.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "buzzsprout.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bwh1.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bybit.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "bypasscensorship.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "c-span.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "c-spanvideo.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cableav.tv",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "calgon.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "calgoncarbon-china.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cams.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "canon.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "canon.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "canva.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "captive.apple.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "caribbeancom.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cdn-telegram.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cdninstagram.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cegid-cloud.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cerebras.ai",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "certificate-transparency.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cf-china.info",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cf-ns.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cf-ns.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cf-ns.site",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cf-ns.tech",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cftest5.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cftest6.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cftest7.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cftest8.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "change.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chat.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chatgpt.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chatgpt.site",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chaturbate.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chii.in",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chinaaffairs.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chinacloud-mobile.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "chinacloudapi.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "chinacloudapp.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "chinacloudsites.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "chinadigitaltimes.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chinamule.com",
+        "from": "cn",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chinapress.com.my",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chobit.cc",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chrome.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chromecast.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "chromestatus.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cht.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ci-en.jp",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cici.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ciciai.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cisco.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cisco.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "citizenlab.ca",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "citizenlab.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "civitai.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ck101.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "clashyun.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "claude.ai",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "claude.app",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "claude.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "claudemcpcontent.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "claudeusercontent.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "clearasil.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "clearasil.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "client-update.queniuqe.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflare-cn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflare-dns.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cloudflare-ipfs.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cloudflareanycast.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflarechina.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflarecn.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflareglobal.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflareinsights-cn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflareperf.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflareprod.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflarestaging.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudflarestatus.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cloudflarestoragegw.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudfront-cn.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudfront-test.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudfront.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cloudfunctions.net",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "clubhouseapi.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cmmedia.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cn-cdn1.skymansion.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cn.bing.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cn.bing.net",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cn.pool.ntp.org",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cna.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cnbeta.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cnbetacdn.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cnpmjs.org",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cnyes.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "coinbase.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "coingecko.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "coinmarketcap.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "comments.app",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "configuration.apple.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "connectcommerce.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "connectcommerce.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "connectedcommerce.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "conoha.jp",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cool18.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "coolloud.org.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "copilot.microsoft.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "costco.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cotweet.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "coze.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "crashlytics.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "crazyshit.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "crocotube.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "crunchyroll.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "csgo.com.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "csgo.wmsj.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "csis.org",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ctee.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ctitv.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ctwant.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "ctyun.online",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cumlouder.com",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cw.com.tw",
+        "from": "non",
+        "to": "gfw",
+        "reason": "hard-foreign:gfwlist,loyalsoldier-gfw"
+      },
+      {
+        "value": "cxacg.com",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      },
+      {
+        "value": "cyber-bay.cn",
+        "from": "non",
+        "to": "cn",
+        "reason": "vote"
+      }
+    ]
+  },
+  "ip_sorting": {
+    "stats": {
+      "mode": "announced-first",
+      "allocated_prefixes": 7554,
+      "registered_prefixes": 7437,
+      "announced_prefixes": 6226,
+      "cn_prefixes": 7469,
+      "cn_v4_addresses": 344754176,
+      "excluded_allocation_only": 6930,
+      "announced_outside_allocation": 126
+    },
+    "excluded_sample": [
+      "1.118.3.0/24",
+      "101.192.128.0/22",
+      "101.192.136.0/21",
+      "101.192.144.0/20",
+      "101.192.160.0/22",
+      "101.192.224.0/19",
+      "101.192.64.0/22",
+      "101.192.72.0/21",
+      "101.192.80.0/22",
+      "101.192.88.0/21",
+      "101.192.96.0/19",
+      "101.193.104.0/22",
+      "101.193.116.0/22",
+      "101.193.128.0/22",
+      "101.193.136.0/21",
+      "101.193.144.0/20",
+      "101.193.160.0/22",
+      "101.193.224.0/19",
+      "101.193.64.0/19",
+      "101.193.96.0/22",
+      "101.232.192.0/21",
+      "101.232.208.0/22",
+      "101.232.216.0/22",
+      "101.232.228.0/22",
+      "101.232.244.0/22",
+      "101.232.248.0/21",
+      "101.237.228.0/23",
+      "101.237.232.0/21",
+      "101.237.240.0/23",
+      "101.237.242.0/24",
+      "101.237.247.0/24",
+      "101.237.248.0/23",
+      "101.237.251.0/24",
+      "101.237.252.0/24",
+      "101.237.254.0/23",
+      "101.36.80.0/23",
+      "103.100.60.0/23",
+      "103.100.63.0/24",
+      "103.100.68.0/22",
+      "103.104.199.0/24",
+      "103.105.132.0/24",
+      "103.105.23.0/24",
+      "103.106.160.0/22",
+      "103.106.203.0/24",
+      "103.108.192.0/22",
+      "103.109.106.0/23",
+      "103.112.172.0/22",
+      "103.112.184.0/22",
+      "103.112.68.0/22",
+      "103.114.72.0/22"
+    ],
+    "outside_sample": [
+      "103.175.197.0/24",
+      "103.38.252.0/23",
+      "103.40.173.0/24",
+      "104.192.108.0/23",
+      "104.192.110.0/24",
+      "117.134.212.0/23",
+      "117.134.218.0/23",
+      "117.134.222.0/23",
+      "117.134.232.0/21",
+      "117.134.240.0/20",
+      "132.237.134.0/24",
+      "144.36.147.0/24",
+      "145.14.71.0/24",
+      "145.14.72.0/22",
+      "145.14.81.0/24",
+      "145.14.82.0/24",
+      "145.14.84.0/24",
+      "145.14.86.0/24",
+      "145.14.88.0/24",
+      "145.14.90.0/24",
+      "146.222.79.0/24",
+      "146.222.81.0/24",
+      "146.222.94.0/24",
+      "147.78.132.0/24",
+      "147.78.134.0/24",
+      "154.72.44.0/24",
+      "154.72.47.0/24",
+      "155.126.176.0/23",
+      "156.107.160.0/23",
+      "156.107.170.0/24",
+      "156.107.179.0/24",
+      "156.107.181.0/24",
+      "16.2.142.0/23",
+      "160.83.110.0/24",
+      "161.163.0.0/21",
+      "161.163.28.0/23",
+      "163.223.72.0/23",
+      "163.244.246.0/24",
+      "178.236.38.0/23",
+      "183.91.37.0/24",
+      "183.91.39.0/24",
+      "183.91.40.0/21",
+      "183.91.49.0/24",
+      "183.91.56.0/24",
+      "183.91.61.0/24",
+      "185.75.173.0/24",
+      "185.75.174.0/24",
+      "192.163.11.0/24",
+      "192.232.97.0/24",
+      "194.138.202.0/23"
+    ]
+  }
+}
