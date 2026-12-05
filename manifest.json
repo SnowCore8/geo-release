@@ -2,11 +2,11 @@
   "schema": 3,
   "build": {
     "go": "go1.27.1",
-    "source_date_epoch": 1796480222,
-    "generated_at": "2026-12-05T14:17:02Z"
+    "source_date_epoch": 1796485567,
+    "generated_at": "2026-12-05T15:46:07Z"
   },
   "inputs": {
-    "config_sha256": "3d92e1deb8fc6564e2bff624b8c4506c3f1a4f4e9ad17c35d9218ed7cc0a6c0a",
+    "config_sha256": "fab599467d16a61f7eff6dcf7b6cfc6daa64af67a2eac19b78cca09276e44009",
     "sources": {
       "asn:v4": {
         "sha256": "b881d19d4918552e5dca17ec0ee327d4b3873d629799063b575efb002c6dcd90",
@@ -57,8 +57,8 @@
         "bytes": 10826
       },
       "local:manual/mihomo-match.txt": {
-        "sha256": "f34f0c3b2fa687c5aabdf66b4ed5a05e3d12c7ce48d1e8677d3d294bf49e2dc1",
-        "bytes": 142
+        "sha256": "6b1815333c27735a4ba36488284180ca9791691ef4777f7b2485ada62b6c2339",
+        "bytes": 169
       },
       "rir:afrinic": {
         "sha256": "1fcde64439503d763c7c48d403c49361b90b65f2bfe461c646961f7ea7b33e1b",
@@ -146,12 +146,12 @@
     "ASN.mmdb": {
       "kind": "mmdb",
       "bytes": 11241166,
-      "sha256": "2aa8fdccda4f081d30f36b5ae87217e8dfdead7a231d424f654a5ac67108bc67"
+      "sha256": "52d8f1d1204f8a79a8e0622d3aed6002e98534343b7d848539c4835fa7af5944"
     },
     "Country.mmdb": {
       "kind": "mmdb",
       "bytes": 2738919,
-      "sha256": "8d0a25d429df68208e1600c57f1141d0b1a2d2ec991ae3fa0008724613ad297d"
+      "sha256": "64f8e1ceb26ae6c47a95f69a8fae18d5f6ad78799c9cccc7a53ac2cfb5954619"
     },
     "claim-audit.json": {
       "kind": "audit",
@@ -264,6 +264,9 @@
       }
     }
   },
+  "warnings": [
+    "resolve: refreshed 1282 of 140696 domains"
+  ],
   "journal": {
     "category": {
       "geoip:cn": 7656,
@@ -287,14 +290,22 @@
     },
     "dead": {
       "candidates": 140696,
-      "derived": 2125,
+      "derived": 2024,
       "protected": 1,
-      "unknown": 32013
+      "unknown": 32114
+    },
+    "reach": {
+      "blocked": 12159,
+      "direct_ok": 26995
     },
     "registry": {
       "asns": 86901,
       "countries": 237,
       "tags": 2
+    },
+    "resolve": {
+      "candidates": 140696,
+      "updated": 1282
     },
     "source": {
       "asn:v4": 558196,
