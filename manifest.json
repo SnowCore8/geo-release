@@ -2,8 +2,8 @@
   "schema": 3,
   "build": {
     "go": "go1.27.1",
-    "source_date_epoch": 1796479317,
-    "generated_at": "2026-12-05T14:01:57Z"
+    "source_date_epoch": 1796480222,
+    "generated_at": "2026-12-05T14:17:02Z"
   },
   "inputs": {
     "config_sha256": "3d92e1deb8fc6564e2bff624b8c4506c3f1a4f4e9ad17c35d9218ed7cc0a6c0a",
@@ -146,12 +146,12 @@
     "ASN.mmdb": {
       "kind": "mmdb",
       "bytes": 11241166,
-      "sha256": "5a6efc19a746d67bf56e9034e4b92da9745a25d5c52b99f3e4ce950fe7bc6536"
+      "sha256": "2aa8fdccda4f081d30f36b5ae87217e8dfdead7a231d424f654a5ac67108bc67"
     },
     "Country.mmdb": {
       "kind": "mmdb",
       "bytes": 2738919,
-      "sha256": "71ce3beb3d7ace2deb3b4594f610e6a6f9edc41b4f590d9607cd3634815cc4b0"
+      "sha256": "8d0a25d429df68208e1600c57f1141d0b1a2d2ec991ae3fa0008724613ad297d"
     },
     "claim-audit.json": {
       "kind": "audit",
@@ -265,7 +265,7 @@
     }
   },
   "warnings": [
-    "resolve: refreshed 2208 of 140703 domains"
+    "resolve: refreshed 2178 of 140703 domains"
   ],
   "journal": {
     "category": {
@@ -290,14 +290,13 @@
     },
     "dead": {
       "candidates": 140703,
-      "derived": 2152,
+      "derived": 2136,
       "protected": 1,
-      "unknown": 31990
+      "unknown": 32006
     },
     "reach": {
       "blocked": 12159,
-      "direct_ok": 26995,
-      "tested": 1
+      "direct_ok": 26995
     },
     "registry": {
       "asns": 86901,
@@ -306,7 +305,7 @@
     },
     "resolve": {
       "candidates": 140703,
-      "updated": 2208
+      "updated": 2178
     },
     "source": {
       "asn:v4": 558196,
