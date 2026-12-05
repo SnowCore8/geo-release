@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "ok": true,
+  "gates": [
+    {
+      "name": "artifacts",
+      "ok": true
+    },
+    {
+      "name": "mmdb-probes",
+      "ok": true
+    },
+    {
+      "name": "dir-consistency",
+      "ok": true
+    },
+    {
+      "name": "checksums",
+      "ok": true,
+      "detail": "sha256sums.txt not written yet"
+    },
+    {
+      "name": "replay",
+      "ok": true
+    },
+    {
+      "name": "floors",
+      "ok": true
+    },
+    {
+      "name": "golden",
+      "ok": true,
+      "detail": "71/71 golden assertions"
+    },
+    {
+      "name": "dead-residue",
+      "ok": true
+    },
+    {
+      "name": "derived",
+      "ok": true
+    },
+    {
+      "name": "hygiene",
+      "ok": true
+    },
+    {
+      "name": "regexp-valid",
+      "ok": true
+    },
+    {
+      "name": "determinism",
+      "ok": true
+    }
+  ]
+}
