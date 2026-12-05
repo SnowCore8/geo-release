@@ -2,11 +2,11 @@
   "schema": 3,
   "build": {
     "go": "go1.27.1",
-    "source_date_epoch": 1796486756,
-    "generated_at": "2026-12-05T16:05:56Z"
+    "source_date_epoch": 1796488660,
+    "generated_at": "2026-12-05T16:37:40Z"
   },
   "inputs": {
-    "config_sha256": "1871ad495569a6cb6627382cf6e48dd5fa3989f9fc6eaa8863a0b6d32b9dc6b1",
+    "config_sha256": "e6724dcc4ea1a0f103df4a68dd3bfe2dd9f791ceb8e1e0b922244a8ccaed8c92",
     "sources": {
       "asn:v4": {
         "sha256": "b881d19d4918552e5dca17ec0ee327d4b3873d629799063b575efb002c6dcd90",
@@ -146,12 +146,12 @@
     "ASN.mmdb": {
       "kind": "mmdb",
       "bytes": 11241166,
-      "sha256": "a472f9e96968f4984c01518fd8daebafa02260ec3d84a5841f0df675c4e3e867"
+      "sha256": "93d35d302662a3277f2e6fb65f08adbcef480e3b298ceec265b7ae3a977ccb64"
     },
     "Country.mmdb": {
       "kind": "mmdb",
       "bytes": 2738919,
-      "sha256": "e9f27c92f78ebfb1cd7a089824141ba785369c8cb97303f1c539693644ac828f"
+      "sha256": "d88ef91884a4b4d28527d04909340aed3b9b91adb6de66499bc582c27d9406d9"
     },
     "claim-audit.json": {
       "kind": "audit",
@@ -264,6 +264,9 @@
       }
     }
   },
+  "warnings": [
+    "resolve: refreshed 1991 of 140698 domains"
+  ],
   "journal": {
     "category": {
       "geoip:cn": 7656,
@@ -287,14 +290,22 @@
     },
     "dead": {
       "candidates": 140698,
-      "derived": 1996,
+      "derived": 1992,
       "protected": 1,
-      "unknown": 32142
+      "unknown": 32146
+    },
+    "reach": {
+      "blocked": 12159,
+      "direct_ok": 26995
     },
     "registry": {
       "asns": 86901,
       "countries": 237,
       "tags": 2
+    },
+    "resolve": {
+      "candidates": 140698,
+      "updated": 1991
     },
     "source": {
       "asn:v4": 558196,
