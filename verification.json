@@ -51,10 +51,6 @@
     {
       "name": "determinism",
       "ok": true
-    },
-    {
-      "name": "enrichment-complete",
-      "ok": true
     }
   ]
 }
