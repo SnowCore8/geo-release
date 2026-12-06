@@ -2,11 +2,11 @@
   "schema": 3,
   "build": {
     "go": "go1.27.4",
-    "source_date_epoch": 1796581726,
-    "generated_at": "2026-12-06T18:28:46Z"
+    "source_date_epoch": 1796582069,
+    "generated_at": "2026-12-06T18:34:29Z"
   },
   "inputs": {
-    "config_sha256": "2facb80cad7a4ff37d3f1e7ed8fa3d6e7a0fc61d73ae412ba712428e039929fa",
+    "config_sha256": "19fb26965842c5609c6aa495f55367ad4f3ba9be71ce1114baf3298ae637ba15",
     "sources": {
       "asn:v4": {
         "sha256": "b881d19d4918552e5dca17ec0ee327d4b3873d629799063b575efb002c6dcd90",
@@ -57,8 +57,8 @@
         "bytes": 10826
       },
       "local:manual/mihomo-match.txt": {
-        "sha256": "6ce9944be09bca34b46252172194cc352a6d37814772fc776c0bfa8ddf43bb67",
-        "bytes": 17125
+        "sha256": "3ea4da99789cc472e11c3cdb583db98bba7a9f68e33e71f9f89d4989d2d1da3a",
+        "bytes": 17170
       },
       "rir:afrinic": {
         "sha256": "11c9e7e44d05697757ec7ae8274c85105fa419b5e60e7ffb783c82ddd5d845a6",
@@ -87,10 +87,10 @@
     },
     "resolution": {
       "schema": 1,
-      "sha256": "8d9aa8b21e6ee92c459069e5b8aaf930c557cc34e921f5aad4e2702d33f8ade8",
-      "total": 141412,
+      "sha256": "ea7164479a1b90a252bc1dee7f8434fc90312e9f43fdbb69054ed33a21647ee7",
+      "total": 141414,
       "ok": 107237,
-      "missing": 34175
+      "missing": 34177
     },
     "probe": {
       "schema": 1,
@@ -146,12 +146,12 @@
     "ASN.mmdb": {
       "kind": "mmdb",
       "bytes": 11241166,
-      "sha256": "6c0dd8393d1a370f7a63f25e61452c4df05d16a84e8b48dfe313f4607c193610"
+      "sha256": "dd3ac9a13144f1ac77d9b6c6c77d3fdc6bb2e75bc5ebf28dfed5af19e6c131c3"
     },
     "Country.mmdb": {
       "kind": "mmdb",
       "bytes": 3411619,
-      "sha256": "0278f735f07114556c0eaff3620f69501caa4ac6a60814ca29fa1abe46baaf60"
+      "sha256": "89dc2dfe60a870e1952a8ef0c318c8f8267c4b14adcc31089c7cbd2ec8ff88e7"
     },
     "claim-audit.json": {
       "kind": "audit",
@@ -265,7 +265,7 @@
     }
   },
   "warnings": [
-    "resolve: refreshed 3 of 141304 domains"
+    "resolve: refreshed 206 of 141306 domains"
   ],
   "journal": {
     "category": {
@@ -289,8 +289,8 @@
       "unresolvable": 162
     },
     "dead": {
-      "candidates": 141304,
-      "derived": 639,
+      "candidates": 141306,
+      "derived": 641,
       "unknown": 33504
     },
     "reach": {
@@ -303,8 +303,8 @@
       "tags": 2
     },
     "resolve": {
-      "candidates": 141304,
-      "updated": 3
+      "candidates": 141306,
+      "updated": 206
     },
     "source": {
       "asn:v4": 558196,
@@ -314,14 +314,14 @@
       "augment:loyalsoldier-gfw": 4468,
       "augment:operator-ip": 4150,
       "builtin:private": 25,
-      "domains": 141572,
+      "domains": 141574,
       "gfwlist": 4416,
       "local:manual/geoip-dual.txt": 6,
       "local:manual/geosite-cn.txt": 261,
       "local:manual/geosite-dual.txt": 10,
       "local:manual/geosite-gfw.txt": 6,
       "local:manual/geosite-proxy.txt": 548,
-      "local:manual/mihomo-match.txt": 620,
+      "local:manual/mihomo-match.txt": 622,
       "prefix_records": 1045305,
       "rir:afrinic": 7234,
       "rir:apnic": 75900,
