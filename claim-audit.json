@@ -6216,6 +6216,20 @@
         ]
       },
       {
+        "value": "06a74c89f5e37271f878c9499e820d25.v.smtcdns.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "120.226.48.179",
+            "country": "CN",
+            "asn": 56047,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
         "value": "06abc.com",
         "type": "domain",
         "ips": [
@@ -8542,18 +8556,6 @@
             ]
           }
         ]
-      },
-      {
-        "value": "0915531111.xin",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "15.197.217.9",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "direct"
       }
     ],
     "geolocation-!cn": [
