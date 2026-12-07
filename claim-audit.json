@@ -3392,6 +3392,20 @@
         ]
       },
       {
+        "value": "033fc99f8a1544f4910fed0ce6964bef.dlied1.cdntips.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "183.232.83.203",
+            "country": "CN",
+            "asn": 56040,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
         "value": "0351data.com",
         "type": "domain",
         "ips": [
@@ -8540,20 +8554,6 @@
           }
         ],
         "reach": "direct"
-      },
-      {
-        "value": "0916001.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "182.92.211.136",
-            "country": "CN",
-            "asn": 37963,
-            "tags": [
-              "china-announced"
-            ]
-          }
-        ]
       }
     ],
     "geolocation-!cn": [
@@ -27600,5 +27600,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 39775
+  "multi_category_domains": 39821
 }
