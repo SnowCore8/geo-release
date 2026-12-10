@@ -14,7 +14,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "00.net",
@@ -167,7 +168,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "001jp.com",
@@ -715,7 +717,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "00it.net",
@@ -968,7 +971,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "010b.com",
@@ -1101,7 +1105,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "010huashi.com",
@@ -1248,18 +1253,6 @@
         ]
       },
       {
-        "value": "01975cf969f20191.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "01caijing.com",
         "type": "domain",
         "ips": [
@@ -1341,7 +1334,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "01skjj.com",
@@ -1411,7 +1405,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "01zenith.net",
@@ -1579,7 +1574,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "020ym.com",
@@ -1822,7 +1818,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "021jingwei.com",
@@ -1921,7 +1918,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "blocked"
       },
       {
         "value": "021wfz.com",
@@ -2624,7 +2622,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "027art.com",
@@ -2816,19 +2815,8 @@
               "china-announced"
             ]
           }
-        ]
-      },
-      {
-        "value": "0283home.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "172.247.47.153",
-            "country": "US",
-            "asn": 40065
-          }
         ],
-        "reach": "direct"
+        "reach": "inconclusive"
       },
       {
         "value": "028desite.com",
@@ -3235,7 +3223,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "031130.xyz",
@@ -3303,7 +3292,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "0311hd.com",
@@ -3331,7 +3321,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "0316366.com",
@@ -3429,7 +3420,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0356f.com",
@@ -3444,18 +3436,6 @@
             ]
           }
         ]
-      },
-      {
-        "value": "0357dc382faf80f5.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
       },
       {
         "value": "0359tv.com",
@@ -3823,7 +3803,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0411gh.com",
@@ -3969,7 +3950,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0437.com",
@@ -4091,6 +4073,43 @@
             "tags": [
               "china-announced"
             ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "04805545.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.225.247.107",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "23.225.247.108",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "154.23.226.49",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "154.23.226.114",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "192.252.191.46",
+            "country": "US",
+            "asn": 152194
+          },
+          {
+            "addr": "192.252.191.47",
+            "country": "US",
+            "asn": 152194
           }
         ],
         "reach": "direct"
@@ -4421,18 +4440,6 @@
         ]
       },
       {
-        "value": "0518home.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "23.224.102.50",
-            "country": "US",
-            "asn": 40065
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "0518yy.com",
         "type": "domain",
         "ips": [
@@ -4592,7 +4599,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "0532.com",
@@ -4744,7 +4752,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "0536weixin.com",
@@ -6646,7 +6655,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0731pgy.com",
@@ -6971,7 +6981,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0755888.com",
@@ -7468,7 +7479,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "inconclusive"
       },
       {
         "value": "07666.com",
@@ -7620,7 +7632,8 @@
               "china-announced"
             ]
           }
-        ]
+        ],
+        "reach": "direct"
       },
       {
         "value": "0771rc.com",
@@ -7923,30 +7936,6 @@
             ]
           }
         ]
-      },
-      {
-        "value": "07f0798569af4d70.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "07fea775dffd96d4.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
       },
       {
         "value": "07sh.com",
@@ -8448,18 +8437,6 @@
         ]
       },
       {
-        "value": "089u.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "47.245.38.229",
-            "country": "US",
-            "asn": 45102
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "08ar.com",
         "type": "domain",
         "ips": [
@@ -8556,9 +8533,106 @@
             ]
           }
         ]
+      },
+      {
+        "value": "0915531111.xin",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "15.197.217.9",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "0916001.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "182.92.211.136",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
+        "value": "0917.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "61.164.108.254",
+            "country": "CN",
+            "asn": 134771,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
+        "value": "0917888.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "203.107.45.167",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
+        "value": "0935e.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "182.92.223.170",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
+        "value": "0937.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "182.92.182.215",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
       }
     ],
     "geolocation-!cn": [
+      {
+        "value": "0.zone",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.103.194.14",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
       {
         "value": "00.net",
         "type": "domain",
@@ -8667,23 +8741,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "000b0fb9410281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "000webhost.com",
@@ -9305,6 +9362,21 @@
         "reach": "inconclusive"
       },
       {
+        "value": "010huaer.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.107.141.139",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "010huashi.com",
         "type": "domain",
         "ips": [
@@ -9375,63 +9447,6 @@
         "reach": "blocked"
       },
       {
-        "value": "0142f5348f8cd094.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.170.162",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.163",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.164",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.165",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.166",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.146",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.147",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.148",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.149",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.150",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0149.com",
         "type": "domain",
         "ips": [
@@ -9439,23 +9454,6 @@
             "addr": "177.3.80.155",
             "country": "HK",
             "asn": 140227
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "014cbd7e810301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -9483,18 +9481,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "01975cf969f20191.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "01bzw.us",
         "type": "domain",
         "ips": [
@@ -9502,35 +9488,6 @@
             "addr": "206.119.72.55",
             "country": "US",
             "asn": 8796
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "01bzw.xyz",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "162.4.84.247",
-            "country": "AU",
-            "asn": 154653
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "01f438bf710301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -9570,6 +9527,21 @@
         "reach": "inconclusive"
       },
       {
+        "value": "01rv.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.107.156.236",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "020.net",
         "type": "domain",
         "ips": [
@@ -9601,6 +9573,21 @@
             "addr": "192.238.142.153",
             "country": "US",
             "asn": 138995
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "020xue.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.97.108.180",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "direct"
@@ -9902,18 +9889,6 @@
         "reach": "direct"
       },
       {
-        "value": "0283home.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "172.247.47.153",
-            "country": "US",
-            "asn": 40065
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "0289kh1448.xin",
         "type": "domain",
         "ips": [
@@ -10026,23 +10001,6 @@
         "reach": "direct"
       },
       {
-        "value": "02b5c31e511032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "02lb.com",
         "type": "domain",
         "ips": [
@@ -10135,6 +10093,21 @@
         "reach": "direct"
       },
       {
+        "value": "0311.cc",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.106.82.121",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "0311led.com",
         "type": "domain",
         "ips": [
@@ -10195,23 +10168,6 @@
         "reach": "blocked"
       },
       {
-        "value": "03369709d10301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0351data.com",
         "type": "domain",
         "ips": [
@@ -10224,13 +10180,16 @@
         "reach": "direct"
       },
       {
-        "value": "0357dc382faf80f5.com",
+        "value": "0356.com",
         "type": "domain",
         "ips": [
           {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
+            "addr": "43.143.208.207",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "direct"
@@ -10258,23 +10217,6 @@
           }
         ],
         "reach": "direct"
-      },
-      {
-        "value": "03770e40910272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "0377auto.com",
@@ -10438,6 +10380,21 @@
         "reach": "blocked"
       },
       {
+        "value": "0411e.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "81.71.11.169",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "0411xslvshi.com",
         "type": "domain",
         "ips": [
@@ -10541,6 +10498,43 @@
           }
         ],
         "reach": "blocked"
+      },
+      {
+        "value": "04805545.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.225.247.107",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "23.225.247.108",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "154.23.226.49",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "154.23.226.114",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "192.252.191.46",
+            "country": "US",
+            "asn": 152194
+          },
+          {
+            "addr": "192.252.191.47",
+            "country": "US",
+            "asn": 152194
+          }
+        ],
+        "reach": "direct"
       },
       {
         "value": "049.com",
@@ -10699,18 +10693,6 @@
             "tags": [
               "china-announced"
             ]
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "0518home.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "23.224.102.50",
-            "country": "US",
-            "asn": 40065
           }
         ],
         "reach": "direct"
@@ -11014,40 +10996,6 @@
         "reach": "direct"
       },
       {
-        "value": "0595a74c711012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "05bf51fa911012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "05by3k248.xin",
         "type": "domain",
         "ips": [
@@ -11068,23 +11016,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "05e44607310271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "05ja1g16464.xin",
@@ -11152,23 +11083,6 @@
             "addr": "170.33.12.185",
             "country": "SG",
             "asn": 134963
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "065423cd010311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -11315,23 +11229,6 @@
         "reach": "blocked"
       },
       {
-        "value": "073e5367a10292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0744tv.com",
         "type": "domain",
         "ips": [
@@ -11342,6 +11239,21 @@
           }
         ],
         "reach": "inconclusive"
+      },
+      {
+        "value": "0755400.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.108.89.31",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
       },
       {
         "value": "075577777.com",
@@ -11543,6 +11455,21 @@
         "reach": "direct"
       },
       {
+        "value": "0771cyts.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "81.71.135.153",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "0772fang.com",
         "type": "domain",
         "ips": [
@@ -11673,47 +11600,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "07f0798569af4d70.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "07fe8668211012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "07fea775dffd96d4.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
       },
       {
         "value": "07jfrv01301.xin",
@@ -11924,23 +11810,6 @@
         "reach": "direct"
       },
       {
-        "value": "08424b74011032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "085432.cfd",
         "type": "domain",
         "ips": [
@@ -12028,18 +11897,6 @@
         "reach": "direct"
       },
       {
-        "value": "089u.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "47.245.38.229",
-            "country": "US",
-            "asn": 45102
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "08ar.com",
         "type": "domain",
         "ips": [
@@ -12108,18 +11965,6 @@
             "addr": "15.197.217.9",
             "country": "US",
             "asn": 16509
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "092394.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "168.76.252.77",
-            "country": "ZA",
-            "asn": 137951
           }
         ],
         "reach": "direct"
@@ -12198,6 +12043,21 @@
         "reach": "blocked"
       },
       {
+        "value": "09527.xin",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.100.90.95",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "096.xin",
         "type": "domain",
         "ips": [
@@ -12232,18 +12092,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "0963d9712a525457.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "0972xxg.com",
         "type": "domain",
         "ips": [
@@ -12268,18 +12116,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "099b127ae166d8f1.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
-      },
-      {
         "value": "09aag016266.xin",
         "type": "domain",
         "ips": [
@@ -12300,18 +12136,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "09b3045664731d42.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "direct"
       },
       {
         "value": "09e12x16370.xin",
@@ -12534,23 +12358,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "0b6e0659811021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0b8ky116130.xin",
         "type": "domain",
         "ips": [
@@ -12571,40 +12378,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "0bdfe52341114.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0bef0493410272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "0bjasw18181.xin",
@@ -12759,40 +12532,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "0c449995810292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0c9a2959d10311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "0car0.com",
@@ -13081,63 +12820,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "0e0c2e9e94622290.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.170.162",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.163",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.164",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.165",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.166",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.146",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.147",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.148",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.149",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.150",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0e7o6216306.xin",
         "type": "domain",
         "ips": [
@@ -13158,63 +12840,6 @@
           }
         ],
         "reach": "inconclusive"
-      },
-      {
-        "value": "0ee18d4c192243b3.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.165.58",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.59",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.60",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.61",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.62",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.82",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.83",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.84",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.85",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.86",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "0egh661666.xin",
@@ -14906,6 +14531,36 @@
         "reach": "direct"
       },
       {
+        "value": "1000zhu.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.97.33.1",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1001p.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.101.69.170",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "1008120.com",
         "type": "domain",
         "ips": [
@@ -14933,6 +14588,21 @@
         "reach": "blocked"
       },
       {
+        "value": "10086.games",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.138.12.200",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "100audio.com",
         "type": "domain",
         "ips": [
@@ -14940,6 +14610,21 @@
             "addr": "47.83.171.110",
             "country": "US",
             "asn": 45102
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "100bt.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "81.69.154.183",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "direct"
@@ -14987,6 +14672,36 @@
           }
         ],
         "reach": "blocked"
+      },
+      {
+        "value": "100eshu.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.107.228.94",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "100exam.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.106.248.242",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
       },
       {
         "value": "100ip.net",
@@ -15410,23 +15125,6 @@
         "reach": "blocked"
       },
       {
-        "value": "108addf0811012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "10966.net",
         "type": "domain",
         "ips": [
@@ -15483,23 +15181,6 @@
         "reach": "direct"
       },
       {
-        "value": "10ec4a74b10281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "10musume.com",
         "type": "domain",
         "ips": [
@@ -15515,23 +15196,6 @@
           }
         ],
         "reach": "direct"
-      },
-      {
-        "value": "10pkpk.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "54.179.117.50",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "10tianqi.com",
@@ -16112,13 +15776,16 @@
         "reach": "direct"
       },
       {
-        "value": "117a6af992d4208e.com",
+        "value": "1168.tv",
         "type": "domain",
         "ips": [
           {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
+            "addr": "39.107.82.132",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "direct"
@@ -16264,35 +15931,6 @@
         "reach": "direct"
       },
       {
-        "value": "11cda806e11012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "11dns.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "11gai.com",
         "type": "domain",
         "ips": [
@@ -16308,6 +15946,21 @@
           }
         ],
         "reach": "blocked"
+      },
+      {
+        "value": "11h5.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "212.129.159.156",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
       },
       {
         "value": "11jav.com",
@@ -16539,6 +16192,21 @@
         "reach": "direct"
       },
       {
+        "value": "121wty.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "193.112.109.171",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "12291.com",
         "type": "domain",
         "ips": [
@@ -16620,23 +16288,6 @@
         "reach": "direct"
       },
       {
-        "value": "122c3e52810272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "12315.xn--5tzm5g",
         "type": "domain",
         "ips": [
@@ -16693,6 +16344,69 @@
             "addr": "43.231.0.193",
             "country": "HK",
             "asn": 133380
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "123366.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "82.156.94.13",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "82.156.94.17",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "82.156.94.45",
+            "country": "CN",
+            "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "120.221.169.148",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "120.221.169.150",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "120.221.170.18",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "120.221.170.30",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "direct"
@@ -16786,6 +16500,18 @@
             "addr": "172.247.84.2",
             "country": "US",
             "asn": 40065
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1234i.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.18.207.6",
+            "country": "CN",
+            "asn": 150374
           }
         ],
         "reach": "direct"
@@ -17294,23 +17020,6 @@
           }
         ],
         "reach": "direct"
-      },
-      {
-        "value": "12590d0ff10272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       },
       {
         "value": "125visa.com",
@@ -17909,6 +17618,36 @@
         "reach": "direct"
       },
       {
+        "value": "132lawyer.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.106.42.162",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "133.cn",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.106.60.129",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
         "value": "13377608388.com",
         "type": "domain",
         "ips": [
@@ -17919,6 +17658,482 @@
           }
         ],
         "reach": "direct"
+      },
+      {
+        "value": "1337x.is",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.224.182.253",
+            "country": "AU",
+            "asn": 133618
+          },
+          {
+            "addr": "199.59.149.231",
+            "country": "US",
+            "asn": 13414
+          },
+          {
+            "addr": "2a03:2880:f12c:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "1337x.st",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.92.40",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.186.49",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3030::6815:5c28",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3033::ac43:ba31",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1337x.to",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.40.193",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.188.67",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3030::ac43:bc43",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3033::6815:28c1",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1337x.tw",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.92.70",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.188.157",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::6815:5c46",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3033::ac43:bc9d",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1337xto.to",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.53.30",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.208.78",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::6815:351e",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3037::ac43:d04e",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "1337xx.to",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.11.234",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.131.213",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3033::ac43:83d5",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3034::6815:bea",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "13524.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.98.140.108",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "135995.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.4.236",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "136bet.app",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.109.70.190",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "43.109.70.191",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "43.109.161.39",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "43.109.161.40",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "43.109.171.98",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "43.109.171.99",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.9",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.10",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.11",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.12",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.13",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.14",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.15",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.16",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.141",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "155.102.4.142",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "163.181.35.187",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "163.181.35.203",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "163.181.77.217",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "163.181.77.218",
+            "country": "US",
+            "asn": 24429
+          },
+          {
+            "addr": "2404:2280:1c8:0:3::5a",
+            "country": "SG",
+            "asn": 24429
+          },
+          {
+            "addr": "2404:2280:1c8:0:3::5b",
+            "country": "SG",
+            "asn": 24429
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "136pic.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.76.189.58",
+            "country": "US",
+            "asn": 401701
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "137139.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "159.138.159.157",
+            "country": "SG",
+            "asn": 136907
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "13726936178.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "156.238.242.74",
+            "country": "SC",
+            "asn": 401696
+          }
+        ],
+        "reach": "inconclusive"
+      },
+      {
+        "value": "13800100.co",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.225.170.74",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "13800100.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.225.170.74",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "138top.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "36.131.206.139",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "36.131.206.142",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "138.113.55.207",
+            "country": "CA",
+            "asn": 54994
+          },
+          {
+            "addr": "183.204.93.33",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "223.109.236.80",
+            "country": "CN",
+            "asn": 56046,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "138vps.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.174.246.36",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "43.174.247.36",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "111.4.225.64",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "112.28.174.246",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "117.163.60.28",
+            "country": "CN",
+            "asn": 56045,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "211.136.106.223",
+            "country": "CN",
+            "asn": 24400,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "240d:c010:18:3::a2",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "240d:c010:81:2:2c00::dd",
+            "country": "SG",
+            "asn": 139341
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "139135.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "37.1.220.158",
+            "country": "AE",
+            "asn": 58061
+          }
+        ],
+        "reach": "inconclusive"
       }
     ],
     "gfw": [
@@ -17947,23 +18162,6 @@
             "addr": "43.156.7.181",
             "country": "SG",
             "asn": 132203
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "000b0fb9410281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -18053,63 +18251,6 @@
         "reach": "blocked"
       },
       {
-        "value": "0142f5348f8cd094.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.170.162",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.163",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.164",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.165",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.166",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.146",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.147",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.148",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.149",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.150",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "0149.com",
         "type": "domain",
         "ips": [
@@ -18122,23 +18263,6 @@
         "reach": "blocked"
       },
       {
-        "value": "014cbd7e810301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "01bzw.us",
         "type": "domain",
         "ips": [
@@ -18146,40 +18270,6 @@
             "addr": "206.119.72.55",
             "country": "US",
             "asn": 8796
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "01bzw.xyz",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "162.4.84.247",
-            "country": "AU",
-            "asn": 154653
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "01d55251a10241.beer",
-        "type": "domain",
-        "reach": "blocked"
-      },
-      {
-        "value": "01f438bf710301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -18228,6 +18318,21 @@
             "addr": "58.64.186.21",
             "country": "HK",
             "asn": 10103
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "021van.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.105.205.8",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
           }
         ],
         "reach": "blocked"
@@ -18293,23 +18398,6 @@
         "reach": "blocked"
       },
       {
-        "value": "02b5c31e511032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "02lb.com",
         "type": "domain",
         "ips": [
@@ -18367,45 +18455,6 @@
             "asn": 134963
           }
         ],
-        "reach": "blocked"
-      },
-      {
-        "value": "03369709d10301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "03770e40910272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "038d0addd10241.beer",
-        "type": "domain",
         "reach": "blocked"
       },
       {
@@ -18553,62 +18602,6 @@
         "reach": "blocked"
       },
       {
-        "value": "058e001fc10251.beer",
-        "type": "domain",
-        "reach": "blocked"
-      },
-      {
-        "value": "0595a74c711012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "05bf51fa911012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "05e44607310271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "064.xin",
         "type": "domain",
         "ips": [
@@ -18616,23 +18609,6 @@
             "addr": "170.33.12.185",
             "country": "SG",
             "asn": 134963
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "065423cd010311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -18671,28 +18647,6 @@
             "asn": 132203
           }
         ],
-        "reach": "blocked"
-      },
-      {
-        "value": "073e5367a10292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0743fd8231024.beer",
-        "type": "domain",
         "reach": "blocked"
       },
       {
@@ -18790,40 +18744,6 @@
         "reach": "blocked"
       },
       {
-        "value": "07fe8668211012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "08424b74011032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "085432.cfd",
         "type": "domain",
         "ips": [
@@ -18855,210 +18775,6 @@
             "addr": "170.33.12.185",
             "country": "SG",
             "asn": 134963
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0b6e0659811021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0bdfe52341114.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0bef0493410272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0c449995810292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0c9a2959d10311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0c9b8639d1024.beer",
-        "type": "domain",
-        "reach": "blocked"
-      },
-      {
-        "value": "0e0c2e9e94622290.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.170.162",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.163",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.164",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.165",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.166",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.146",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.147",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.148",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.149",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.3.150",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "0ee18d4c192243b3.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.165.58",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.59",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.60",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.61",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.62",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.82",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.83",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.84",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.85",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.86",
-            "country": "HK",
-            "asn": 45753
           }
         ],
         "reach": "blocked"
@@ -19277,23 +18993,6 @@
         "reach": "blocked"
       },
       {
-        "value": "108addf0811012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "10966.net",
         "type": "domain",
         "ips": [
@@ -19328,40 +19027,6 @@
             "addr": "2a03:2880:f134:183:face:b00c:0:25de",
             "country": "IE",
             "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "10ec4a74b10281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "10pkpk.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "54.179.117.50",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
           }
         ],
         "reach": "blocked"
@@ -19475,35 +19140,6 @@
         "reach": "blocked"
       },
       {
-        "value": "11cda806e11012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "11dns.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "11gai.com",
         "type": "domain",
         "ips": [
@@ -19543,23 +19179,6 @@
           },
           {
             "addr": "15.197.225.128",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "122c3e52810272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
             "country": "US",
             "asn": 16509
           }
@@ -19719,23 +19338,6 @@
         "reach": "blocked"
       },
       {
-        "value": "12590d0ff10272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "126728.net",
         "type": "domain",
         "ips": [
@@ -19834,18 +19436,6 @@
         "reach": "blocked"
       },
       {
-        "value": "136.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "54.179.117.50",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "136pic.com",
         "type": "domain",
         "ips": [
@@ -19865,23 +19455,6 @@
             "addr": "159.138.159.157",
             "country": "SG",
             "asn": 136907
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "13c283b0710281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -20028,23 +19601,6 @@
         "reach": "blocked"
       },
       {
-        "value": "1606c348011042.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "163.cm",
         "type": "domain",
         "ips": [
@@ -20076,23 +19632,6 @@
             "addr": "8.219.160.99",
             "country": "SG",
             "asn": 45102
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "16537.ru",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "37.187.202.102",
-            "country": "FR",
-            "asn": 16276
-          },
-          {
-            "addr": "176.31.176.81",
-            "country": "FR",
-            "asn": 16276
           }
         ],
         "reach": "blocked"
@@ -20313,23 +19852,6 @@
         "reach": "blocked"
       },
       {
-        "value": "17293879b10261.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "173kz.com",
         "type": "domain",
         "ips": [
@@ -20510,23 +20032,6 @@
         "reach": "blocked"
       },
       {
-        "value": "181709bd610271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "182682.xyz",
         "type": "domain",
         "ips": [
@@ -20667,23 +20172,6 @@
         "reach": "blocked"
       },
       {
-        "value": "18db5cd8710292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "18eighteen.com",
         "type": "domain",
         "ips": [
@@ -20718,23 +20206,6 @@
             "addr": "2606:4700:3037::6815:33b6",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "18fd54f1b1114.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -21027,23 +20498,6 @@
         "reach": "blocked"
       },
       {
-        "value": "1b0dbdb5310311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "1c38.com",
         "type": "domain",
         "ips": [
@@ -21056,35 +20510,6 @@
         "reach": "blocked"
       },
       {
-        "value": "1c767ba9310272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "1c96b435fa52e4bf.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "198.44.248.116",
-            "country": "US",
-            "asn": 134548
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "1cdakj.com",
         "type": "domain",
         "ips": [
@@ -21092,74 +20517,6 @@
             "addr": "160.202.75.87",
             "country": "US",
             "asn": 46261
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "1e44f70c510272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "1e9d98e731024.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "1f1bc1d5310272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "1f6cd3ca611032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -21430,18 +20787,6 @@
         "reach": "blocked"
       },
       {
-        "value": "1smart.org",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "172.65.211.209",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "1watchmygf.com",
         "type": "domain",
         "ips": [
@@ -21581,23 +20926,6 @@
             "addr": "144.168.73.166",
             "country": "US",
             "asn": 22552
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "211d2977a10301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -21752,35 +21080,6 @@
         "reach": "blocked"
       },
       {
-        "value": "229.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "93.179.125.71",
-            "country": "CA",
-            "asn": 25820
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "22cc0971910251.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "231122.com",
         "type": "domain",
         "ips": [
@@ -21793,18 +21092,6 @@
             "addr": "2a03:2880:f130:83:face:b00c:0:25de",
             "country": "IE",
             "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2333u.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
           }
         ],
         "reach": "blocked"
@@ -21834,57 +21121,6 @@
             "addr": "47.76.105.246",
             "country": "US",
             "asn": 45102
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "234f0188110291.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2354b5daa10311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "238e22bf310251.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -21938,35 +21174,6 @@
             "addr": "23.248.211.94",
             "country": "US",
             "asn": 138415
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "24198ef3f855c8ff.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "246b35da610272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -22050,23 +21257,6 @@
         "reach": "blocked"
       },
       {
-        "value": "2551aa29811031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "258jrs.com",
         "type": "domain",
         "ips": [
@@ -22079,23 +21269,6 @@
             "addr": "23.145.248.92",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "25dddaa6f10261.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -22182,86 +21355,6 @@
             "addr": "2606:4700:90c6::d4eb:89b0",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "26a9118418e77c84.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "26c23b9f311042.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "26d124fdb11032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "26e02ca8210272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "26f4a1f8f10271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -22366,45 +21459,11 @@
         "reach": "blocked"
       },
       {
-        "value": "282626.xyz",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "299906.com",
         "type": "domain",
         "ips": [
           {
             "addr": "43.198.190.53",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "29c17146910271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
             "country": "US",
             "asn": 16509
           }
@@ -22419,47 +21478,6 @@
             "addr": "74.206.182.204",
             "country": "US",
             "asn": 27589
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2b71f0159d3b2d42.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2b7a44c2110251.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2bbd099f5dc4d3aa.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
           }
         ],
         "reach": "blocked"
@@ -22521,23 +21539,6 @@
         "reach": "blocked"
       },
       {
-        "value": "2d6cd83bf10261.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "2dph.com",
         "type": "domain",
         "ips": [
@@ -22580,69 +21581,6 @@
             "addr": "20.2.8.21",
             "country": "US",
             "asn": 8075
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2ed1fefd710272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2ed7d8ec410271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2ee8565103abf121.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "180.178.57.242",
-            "country": "HK",
-            "asn": 963
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "2f24ad2dc10261.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -22801,23 +21739,6 @@
         "reach": "blocked"
       },
       {
-        "value": "31998a86110251.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "319d3741ad1da914.com",
         "type": "domain",
         "ips": [
@@ -22878,57 +21799,6 @@
         "reach": "blocked"
       },
       {
-        "value": "32495fe5f11042.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3259b95be11032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "327aa34f510311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "3286.cc",
         "type": "domain",
         "ips": [
@@ -22936,35 +21806,6 @@
             "addr": "148.135.33.216",
             "country": "US",
             "asn": 35916
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "32a5d6351989b210.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "330d5ba0e1024.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -23080,40 +21921,6 @@
             "addr": "165.154.113.20",
             "country": "HK",
             "asn": 135377
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "354d7967c11032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "35e0510ae11032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -23352,64 +22159,6 @@
         "reach": "blocked"
       },
       {
-        "value": "36ab8227e10311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "372951b2210301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "373a5e2a6f8a3f9a.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3768.org",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "170.178.174.249",
-            "country": "US",
-            "asn": 46844
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "3789av.com",
         "type": "domain",
         "ips": [
@@ -23417,108 +22166,6 @@
             "addr": "191.223.41.35",
             "country": "HK",
             "asn": 140227
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "37a15fd3b16897ba.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "38387.app",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "43.251.56.79",
-            "country": "TW",
-            "asn": 7483
-          },
-          {
-            "addr": "103.42.146.97",
-            "country": "TW",
-            "asn": 7483
-          },
-          {
-            "addr": "103.42.146.100",
-            "country": "TW",
-            "asn": 7483
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "38b06119b10271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3949006e510272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "39b86269e11031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "39bfe802d10292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -23565,103 +22212,6 @@
         "reach": "blocked"
       },
       {
-        "value": "3b2479faf10301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3c1bddb4110301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3c324f3ae10241.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3c5a7b25910281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3c9035c3bd9e7599.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "122.10.110.171",
-            "country": "HK",
-            "asn": 134548
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3cf6c871511032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "3d-xxx.com",
         "type": "domain",
         "ips": [
@@ -23669,23 +22219,6 @@
             "addr": "78.108.178.221",
             "country": "CA",
             "asn": 62160
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3d2848f7811042.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -23846,23 +22379,6 @@
         "reach": "blocked"
       },
       {
-        "value": "3ded4c0f310311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "3dfuckhouse.com",
         "type": "domain",
         "ips": [
@@ -23894,69 +22410,6 @@
             "addr": "78.108.178.221",
             "country": "CA",
             "asn": 62160
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3e306b2a010272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3e5da509e10271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3f4155b1310311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "3f5348d2ff43ee00.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
           }
         ],
         "reach": "blocked"
@@ -24234,74 +22687,6 @@
         "reach": "blocked"
       },
       {
-        "value": "408ec542b10281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "409a1957110311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "409d0a7b710241.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "40c53fc1d11021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "40somethingmag.com",
         "type": "domain",
         "ips": [
@@ -24349,40 +22734,6 @@
         "reach": "blocked"
       },
       {
-        "value": "4132c3c4011021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "413cd5ac210291.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "41ms.com",
         "type": "domain",
         "ips": [
@@ -24393,23 +22744,6 @@
             "tags": [
               "china-announced"
             ]
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "420d586841024.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -24488,35 +22822,6 @@
         "reach": "blocked"
       },
       {
-        "value": "432b4376611021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "43439g.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "91.195.240.94",
-            "country": "DE",
-            "asn": 47846
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "436400.com",
         "type": "domain",
         "ips": [
@@ -24524,40 +22829,6 @@
             "addr": "170.33.12.185",
             "country": "SG",
             "asn": 134963
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "43803a8c410261.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4393ce88a10272.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -24605,63 +22876,6 @@
             "addr": "2a03:2880:f134:83:face:b00c:0:25de",
             "country": "IE",
             "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "44440fd0d212bb76.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "148.66.7.122",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.123",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.124",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.125",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.126",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.66",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.67",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.68",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.69",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.70",
-            "country": "HK",
-            "asn": 45753
           }
         ],
         "reach": "blocked"
@@ -24755,18 +22969,6 @@
         "reach": "blocked"
       },
       {
-        "value": "4488e4460a95a041.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "172.65.211.209",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "4499.com",
         "type": "domain",
         "ips": [
@@ -24801,40 +23003,6 @@
             "addr": "2606:4700:3037::6815:591c",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4506ecebe10292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "451f46bd110281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -24877,18 +23045,6 @@
             "addr": "2606:4700:3037::6815:3ffd",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "455a525cfff81301.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.141",
-            "country": "AU",
-            "asn": 133618
           }
         ],
         "reach": "blocked"
@@ -25006,35 +23162,6 @@
         "reach": "blocked"
       },
       {
-        "value": "471f94eab9784273.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.212.142",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "472ac621b11032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "47787.com",
         "type": "domain",
         "ips": [
@@ -25062,57 +23189,6 @@
             "addr": "43.242.128.31",
             "country": "HK",
             "asn": 133199
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "478bc6c1c10301.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "47964154c11021.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "48251413f10281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -25347,221 +23423,11 @@
         "reach": "blocked"
       },
       {
-        "value": "4957b5fd7265b790.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "148.66.7.122",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.123",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.124",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.125",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.7.126",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.66",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.67",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.68",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.69",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "148.66.10.70",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4a4779c371024.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4b145a7b110292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4b784b66f10311.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4b9953f631024.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4ba69ed8e10292.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4ccd82a0d11031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4d2bc4d7311031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4d64c7aff11031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "4ebaytraders.com",
         "type": "domain",
         "ips": [
           {
             "addr": "3.33.139.32",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4ef06207210281.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
             "country": "US",
             "asn": 16509
           }
@@ -25692,23 +23558,6 @@
             "addr": "2a06:98c1:3107::ac40:90f9",
             "country": "US",
             "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "4kgj.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -26163,23 +24012,6 @@
         "reach": "blocked"
       },
       {
-        "value": "512612.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "13.248.213.45",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "76.223.67.189",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "51569.com",
         "type": "domain",
         "ips": [
@@ -26598,18 +24430,6 @@
         "reach": "blocked"
       },
       {
-        "value": "5252b.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "66.232.14.145",
-            "country": "HK",
-            "asn": 59371
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "5278.cc",
         "type": "domain",
         "ips": [
@@ -26681,18 +24501,6 @@
         "reach": "blocked"
       },
       {
-        "value": "52huaqiao.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "208.98.43.96",
-            "country": "US",
-            "asn": 46844
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "52magic.net",
         "type": "domain",
         "ips": [
@@ -26751,23 +24559,6 @@
         "reach": "blocked"
       },
       {
-        "value": "534d73a9411032.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "535v.com",
         "type": "domain",
         "ips": [
@@ -26819,23 +24610,6 @@
         "reach": "blocked"
       },
       {
-        "value": "5401da8c911031.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "54391.com",
         "type": "domain",
         "ips": [
@@ -26843,40 +24617,6 @@
             "addr": "103.233.255.82",
             "country": "HK",
             "asn": 401701
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "544e5adac11012.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "54b03611f10271.beer",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "44.233.250.75",
-            "country": "US",
-            "asn": 16509
-          },
-          {
-            "addr": "52.38.196.63",
-            "country": "US",
-            "asn": 16509
           }
         ],
         "reach": "blocked"
@@ -26894,63 +24634,6 @@
         "reach": "blocked"
       },
       {
-        "value": "551d811bb4ddf283.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "112.121.165.58",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.59",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.60",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.61",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.165.62",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.82",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.83",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.84",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.85",
-            "country": "HK",
-            "asn": 45753
-          },
-          {
-            "addr": "112.121.170.86",
-            "country": "HK",
-            "asn": 45753
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
         "value": "55344.com",
         "type": "domain",
         "ips": [
@@ -26963,18 +24646,2302 @@
         "reach": "blocked"
       },
       {
-        "value": "558.com",
+        "value": "55dai.com",
         "type": "domain",
         "ips": [
           {
-            "addr": "208.98.40.39",
-            "country": "US",
-            "asn": 46844
+            "addr": "43.153.249.198",
+            "country": "SG",
+            "asn": 132203
           },
           {
-            "addr": "208.98.43.38",
+            "addr": "43.153.254.91",
+            "country": "SG",
+            "asn": 132203
+          },
+          {
+            "addr": "43.163.180.183",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "55dndn.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "162.209.146.83",
             "country": "US",
-            "asn": 46844
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "55duanzi.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.205.67.62",
+            "country": "SC",
+            "asn": 9294
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5611.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "45.205.5.58",
+            "country": "SC",
+            "asn": 8796
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5629.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.156.66.222",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5654.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "138.2.113.183",
+            "country": "US",
+            "asn": 31898
+          },
+          {
+            "addr": "168.107.51.238",
+            "country": "US",
+            "asn": 31898
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "56bid.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.155.144.121",
+            "country": "SG",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "56md.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.120.80.111",
+            "country": "HK",
+            "asn": 139021
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5707777.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.224.227.157",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.224.227.189",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.224.227.235",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.242.128.30",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "43.242.128.31",
+            "country": "HK",
+            "asn": 133199
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "57df3696bffd3eb4.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "122.10.110.160",
+            "country": "HK",
+            "asn": 134548
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "57yy.site",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "142.0.139.229",
+            "country": "US",
+            "asn": 54600
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "58.xn--vhquv",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.143.11.188",
+            "country": "HK",
+            "asn": 138152
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "583go.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.243.247.136",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "58avgo.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.35.238",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.181.51",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3030::ac43:b533",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3036::6815:23ee",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "58bd0ad4222284cf.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "20.255.96.50",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "58eventer.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.230.171.236",
+            "country": "HK",
+            "asn": 132839
+          },
+          {
+            "addr": "154.216.45.243",
+            "country": "SC",
+            "asn": 132839
+          },
+          {
+            "addr": "154.220.41.169",
+            "country": "SC",
+            "asn": 132839
+          },
+          {
+            "addr": "156.250.153.7",
+            "country": "SC",
+            "asn": 132839
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "59178.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.86.67.183",
+            "country": "HK",
+            "asn": 138995
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "592r.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "182.16.68.52",
+            "country": "HK",
+            "asn": 963
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "59b2b.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.250.189.247",
+            "country": "HK",
+            "asn": 153494
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "59mvmv.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "162.209.146.83",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5adanhao.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.221.18.137",
+            "country": "SC",
+            "asn": 142403
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5cb69e8045837fa9.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "20.255.96.50",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5enhjla7z.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.239.31.251",
+            "country": "US",
+            "asn": 45102
+          },
+          {
+            "addr": "47.242.118.71",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5gh.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "54.179.117.50",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5iyuyan.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.23.246.207",
+            "country": "US",
+            "asn": 8796
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "5kda.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.199.203.87",
+            "country": "SC",
+            "asn": 9294
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6.xn--fjq720a",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.242.41.125",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "608.vip",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "142.0.129.98",
+            "country": "US",
+            "asn": 54600
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "60plusmilfs.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "209.208.211.200",
+            "country": "US",
+            "asn": 11767
+          },
+          {
+            "addr": "2001::1f0d:60c2"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "611study.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.248.169.48",
+            "country": "US",
+            "asn": 16509
+          },
+          {
+            "addr": "76.223.54.146",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "611study.icu",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.93.100",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "108.160.161.20",
+            "country": "US",
+            "asn": 19679
+          },
+          {
+            "addr": "172.67.208.167",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3032::6815:5d64",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3036::ac43:d0a7",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2a03:2880:f117:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6164.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.229.6.5",
+            "country": "HK",
+            "asn": 59371
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "62.vip",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "180.178.36.77",
+            "country": "HK",
+            "asn": 45753
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "62456e3303420792.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.156.25.192",
+            "country": "MY",
+            "asn": 400619
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "630book.cc",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.127.240.103",
+            "country": "HK",
+            "asn": 137535
+          },
+          {
+            "addr": "221.128.241.72",
+            "country": "CN",
+            "asn": 18180
+          },
+          {
+            "addr": "221.128.241.77",
+            "country": "CN",
+            "asn": 18180
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "630book.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.235.176.142",
+            "country": "US",
+            "asn": 138415
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "634.tv",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.76.29",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.186.28",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3035::6815:4c1d",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3037::ac43:ba1c",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "63936b71f3e4ab6a.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "206.119.121.60",
+            "country": "US",
+            "asn": 18186
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "63b4ff1aeff2818d.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "45.66.131.99",
+            "country": "DE",
+            "asn": 3258
+          },
+          {
+            "addr": "45.89.235.30",
+            "country": "DE",
+            "asn": 3258
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "644446.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "54.179.117.50",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6453.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.190.245.74",
+            "country": "US",
+            "asn": 133199
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "645ajm.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.145.248.54",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "23.145.248.92",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "655hfe.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.145.248.54",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6605oo.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.162.125.120",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.121",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.122",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.124",
+            "country": "US",
+            "asn": 18186
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6633488.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.162.125.215",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.216",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.217",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.218",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.219",
+            "country": "US",
+            "asn": 18186
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "66446200.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.93.124.94",
+            "country": "HK",
+            "asn": 59371
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "666532.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.146.250",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "198.16.60.58",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "666546.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.146.250",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "198.16.60.58",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "666548.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.146.250",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "198.16.60.58",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "666666.host",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.174.246.24",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "43.174.247.24",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "111.4.225.64",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "112.28.174.246",
+            "country": "CN",
+            "asn": 9808,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "117.163.60.28",
+            "country": "CN",
+            "asn": 56045,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "211.136.106.223",
+            "country": "CN",
+            "asn": 24400,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "240d:c010:18:3::a2",
+            "country": "SG",
+            "asn": 139341
+          },
+          {
+            "addr": "240d:c010:81:2:2c00::dd",
+            "country": "SG",
+            "asn": 139341
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6669832.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.88.218.4",
+            "country": "US",
+            "asn": 8075
+          },
+          {
+            "addr": "20.24.220.169",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "666shuwu.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.120.80.111",
+            "country": "HK",
+            "asn": 139021
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "669322.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "20.189.96.94",
+            "country": "US",
+            "asn": 8075
+          },
+          {
+            "addr": "23.132.132.63",
+            "country": "US",
+            "asn": 402169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "669pic.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.86.67.21",
+            "country": "HK",
+            "asn": 138995
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "669zw.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.127.240.103",
+            "country": "HK",
+            "asn": 137535
+          },
+          {
+            "addr": "221.128.241.72",
+            "country": "CN",
+            "asn": 18180
+          },
+          {
+            "addr": "221.128.241.77",
+            "country": "CN",
+            "asn": 18180
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "66rou.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.6.109.129",
+            "country": "US",
+            "asn": 398823
+          },
+          {
+            "addr": "38.6.115.7",
+            "country": "US",
+            "asn": 398823
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "66wwmm.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "5.78.142.187",
+            "country": "DE",
+            "asn": 212317
+          },
+          {
+            "addr": "199.59.148.15",
+            "country": "US",
+            "asn": 13414
+          },
+          {
+            "addr": "2001::453f:b4ad"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "678.xn--vhquv",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.242.41.125",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "67876.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "160.20.59.155",
+            "country": "HK",
+            "asn": 133115
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6788888.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "20.189.96.94",
+            "country": "US",
+            "asn": 8075
+          },
+          {
+            "addr": "23.226.8.22",
+            "country": "HK",
+            "asn": 23881
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "678ie.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.76.105.246",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "67cha.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "170.33.12.185",
+            "country": "SG",
+            "asn": 134963
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6816.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.254.110.84",
+            "country": "HK",
+            "asn": 152194
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "682.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "54.179.117.50",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6912s.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.88.218.4",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6917.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.79.64.141",
+            "country": "US",
+            "asn": 45102
+          },
+          {
+            "addr": "47.253.28.53",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "69bag.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "156.241.125.242",
+            "country": "SC",
+            "asn": 135097
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "69loli.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "69.171.229.11",
+            "country": "US",
+            "asn": 32934
+          },
+          {
+            "addr": "172.65.224.202",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2001::80f2:fa9b"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "69re.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.225.104.235",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "23.225.104.236",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "23.225.104.237",
+            "country": "US",
+            "asn": 40065
+          },
+          {
+            "addr": "23.225.104.238",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6dcg.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "107.172.97.189",
+            "country": "US",
+            "asn": 36352
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6do.news",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.200.30.143",
+            "country": "JP",
+            "asn": 138968
+          },
+          {
+            "addr": "104.21.67.91",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.219.37",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::6815:435b",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3037::ac43:db25",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2a03:2880:f102:183:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6do.world",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "31.13.96.195",
+            "country": "IE",
+            "asn": 32934
+          },
+          {
+            "addr": "104.21.76.203",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.200.181",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::6815:4ccb",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::ac43:c8b5",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2a03:2880:f12a:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6fm4dcpj31.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.76.29.138",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6h979.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "45.138.71.196",
+            "country": "HK",
+            "asn": 35251
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6ie6.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "107.173.31.66",
+            "country": "US",
+            "asn": 36352
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6jz.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "128.14.163.252",
+            "country": "US",
+            "asn": 21859
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6mature9.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "192.133.138.44",
+            "country": "US",
+            "asn": 15317
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6park.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "51.195.131.124",
+            "country": "FR",
+            "asn": 16276
+          },
+          {
+            "addr": "199.16.158.9",
+            "country": "US",
+            "asn": 13414
+          },
+          {
+            "addr": "2a03:2880:f11f:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6parkbbs.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "51.195.131.124",
+            "country": "FR",
+            "asn": 16276
+          },
+          {
+            "addr": "173.244.209.150",
+            "country": "US",
+            "asn": 13213
+          },
+          {
+            "addr": "2a03:2880:f127:283:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6parker.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "51.77.121.190",
+            "country": "FR",
+            "asn": 16276
+          },
+          {
+            "addr": "98.159.108.58",
+            "country": "US",
+            "asn": 63023
+          },
+          {
+            "addr": "2a03:2880:f111:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6parknews.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "51.195.131.124",
+            "country": "FR",
+            "asn": 16276
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6wwww.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.133.146.195",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6xxxvideos.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "109.206.161.83",
+            "country": "US",
+            "asn": 50245
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6young.site",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "76.76.21.21",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "6zu.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "170.33.12.185",
+            "country": "SG",
+            "asn": 134963
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "707598.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "140.245.37.38",
+            "country": "US",
+            "asn": 31898
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "710hf.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.161.253.157",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "714.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "85.149.176.5",
+            "country": "MH"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7172737.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "122.10.27.2",
+            "country": "HK",
+            "asn": 134548
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "71wl.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.163.62.40",
+            "country": "SG",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "721av.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "182.16.68.52",
+            "country": "HK",
+            "asn": 963
+          },
+          {
+            "addr": "208.31.254.33",
+            "country": "US",
+            "asn": 174
+          },
+          {
+            "addr": "2001::4a56:3d0"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "727380.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.84.23.140",
+            "country": "SC",
+            "asn": 209242
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7291v.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.88.218.4",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "72dj.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.243.250.119",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "72dns.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.39.83.56",
+            "country": "US",
+            "asn": 8796
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "743bvw.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.145.248.54",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "23.145.248.92",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "748av.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.132.186",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "751257.vip",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "137.220.156.119",
+            "country": "SG",
+            "asn": 4907
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7631.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "54.179.117.50",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7719.me",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.60.210",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.201.128",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3035::ac43:c980",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3037::6815:3cd2",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7722wx.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.223.139",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "777biubiu.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "119.8.52.87",
+            "country": "SG",
+            "asn": 136907
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "77bh.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "159.138.43.193",
+            "country": "SG",
+            "asn": 136907
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "77nt.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.86.186",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "77nt.info",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.86.186",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "77vcd.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.248.169.48",
+            "country": "US",
+            "asn": 16509
+          },
+          {
+            "addr": "76.223.54.146",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7829t.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.88.218.4",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "785956.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.224.227.157",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.224.227.189",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.224.227.235",
+            "country": "HK",
+            "asn": 400619
+          },
+          {
+            "addr": "43.242.128.30",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "43.242.128.31",
+            "country": "HK",
+            "asn": 133199
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "788899.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.85.60.150",
+            "country": "SC",
+            "asn": 55967
+          },
+          {
+            "addr": "165.154.113.20",
+            "country": "HK",
+            "asn": 135377
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "78901.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "210.209.125.3",
+            "country": "HK",
+            "asn": 10103
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "78gk.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "112.213.118.29",
+            "country": "HK",
+            "asn": 152194
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "790.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.254.110.84",
+            "country": "HK",
+            "asn": 152194
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "798zb.tv",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.120.80.111",
+            "country": "HK",
+            "asn": 139021
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7a.cm",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.210.32.31",
+            "country": "SG",
+            "asn": 45102
+          },
+          {
+            "addr": "8.210.250.129",
+            "country": "SG",
+            "asn": 45102
+          },
+          {
+            "addr": "47.242.218.87",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7capture.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "213.186.33.19",
+            "country": "FR",
+            "asn": 16276
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7ho.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "170.33.12.185",
+            "country": "SG",
+            "asn": 134963
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7mm.tv",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.21.31.39",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.174.240",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "199.59.148.15",
+            "country": "US",
+            "asn": 13414
+          },
+          {
+            "addr": "2001::1f0d:5722"
+          },
+          {
+            "addr": "2606:4700:3030::6815:1f27",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3031::ac43:aef0",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7tenet.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.145.136.163",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7tnt.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.89.102.199",
+            "country": "SC",
+            "asn": 142286
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "7wnews.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.138.212.253",
+            "country": "SG",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8-d.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.248.169.48",
+            "country": "US",
+            "asn": 16509
+          },
+          {
+            "addr": "76.223.54.146",
+            "country": "US",
+            "asn": 16509
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8.biz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.218.126.38",
+            "country": "SG",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8006506.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "45.144.139.30",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "45.144.139.110",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "45.144.139.127",
+            "country": "HK",
+            "asn": 133199
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8006511.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "45.144.139.30",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "45.144.139.110",
+            "country": "HK",
+            "asn": 133199
+          },
+          {
+            "addr": "45.144.139.127",
+            "country": "HK",
+            "asn": 133199
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "800li.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "1.1.1.1",
+            "country": "AU",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "800xiaoshuo.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.248.211.94",
+            "country": "US",
+            "asn": 138415
+          },
+          {
+            "addr": "221.128.241.56",
+            "country": "CN",
+            "asn": 18180
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "80800.vip",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "154.89.156.53",
+            "country": "SC",
+            "asn": 400619
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8081.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.130.2.200",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "809090.xyz",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.154.25.204",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "80bi.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "128.14.163.252",
+            "country": "US",
+            "asn": 21859
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "80kuku.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.129.196.213",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "80txt.cc",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.235.176.142",
+            "country": "US",
+            "asn": 138415
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "80txt.la",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "23.224.86.178",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "810840.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.56.26.214",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8162t.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "13.88.218.4",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "81677.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.91.238.53",
+            "country": "US",
+            "asn": 45102
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "81761.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "123.58.217.64",
+            "country": "HK",
+            "asn": 135377
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8185t.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "20.24.220.169",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "81tower.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "172.241.213.97",
+            "country": "US",
+            "asn": 395954
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "82mvmv.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "162.209.146.83",
+            "country": "US",
+            "asn": 40065
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "82pk.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.226.153.187",
+            "country": "HK",
+            "asn": 135357
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "8336.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "38.162.125.135",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "124.248.66.45",
+            "country": "CN",
+            "asn": 58461,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "124.248.66.53",
+            "country": "CN",
+            "asn": 58461,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "83753751.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "43.155.89.234",
+            "country": "SG",
+            "asn": 132203
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "85229666.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "4.78.139.50",
+            "country": "US",
+            "asn": 3356
+          },
+          {
+            "addr": "38.162.125.120",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.121",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.122",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "38.162.125.124",
+            "country": "US",
+            "asn": 18186
+          },
+          {
+            "addr": "2001::c73b:9461"
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "85cc.us",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "216.245.197.45",
+            "country": "US",
+            "asn": 46475
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "86kang.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "103.96.150.87",
+            "country": "HK",
+            "asn": 139021
           }
         ],
         "reach": "blocked"
@@ -27602,5 +27569,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 39833
+  "multi_category_domains": 42111
 }
