@@ -17,7 +17,7 @@
     {
       "name": "checksums",
       "ok": true,
-      "detail": "sha256sums.txt not written yet"
+      "detail": "sha256sums.txt is written after the gates run"
     },
     {
       "name": "replay",
