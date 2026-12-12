@@ -26529,6 +26529,50 @@
         "reach": "blocked"
       },
       {
+        "value": "aicode.clients.google.com",
+        "type": "full",
+        "ips": [
+          {
+            "addr": "142.250.197.46",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.197.78",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:81f::200e",
+            "country": "AU",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "aicode.clients6.google.com",
+        "type": "full",
+        "ips": [
+          {
+            "addr": "142.250.197.74",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.199.234",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:805::200a",
+            "country": "AU",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
         "value": "aicode.googleapis.com",
         "type": "domain",
         "ips": [
@@ -26813,11 +26857,6 @@
             "asn": 18180
           }
         ],
-        "reach": "blocked"
-      },
-      {
-        "value": "airuniversity.af.edu",
-        "type": "domain",
         "reach": "blocked"
       },
       {
@@ -27234,6 +27273,28 @@
         "reach": "blocked"
       },
       {
+        "value": "alkalicore-pa.clients.google.com",
+        "type": "full",
+        "ips": [
+          {
+            "addr": "142.250.197.46",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.198.142",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:81f::200e",
+            "country": "AU",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
         "value": "alkalicore-pa.clients6.google.com",
         "type": "full",
         "ips": [
@@ -27249,6 +27310,28 @@
           },
           {
             "addr": "2404:6800:4005:81a::200a",
+            "country": "AU",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "alkalimakersuite-pa.clients.google.com",
+        "type": "full",
+        "ips": [
+          {
+            "addr": "142.250.197.46",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.197.78",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:81f::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -28622,6 +28705,28 @@
         "reach": "blocked"
       },
       {
+        "value": "antigravity.google.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "142.250.198.174",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.199.78",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:805::200e",
+            "country": "AU",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
         "value": "antigravity.googleapis.com",
         "type": "full",
         "ips": [
@@ -28703,6 +28808,28 @@
           {
             "addr": "2001:4860:4847:400::",
             "country": "US",
+            "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "antigravity.static.usercontent.goog",
+        "type": "full",
+        "ips": [
+          {
+            "addr": "142.250.198.161",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "142.250.199.193",
+            "country": "US",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4005:805::2001",
+            "country": "AU",
             "asn": 15169
           }
         ],
@@ -30117,134 +30244,6 @@
           }
         ],
         "reach": "blocked"
-      },
-      {
-        "value": "archive.org",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "207.241.224.2",
-            "country": "US",
-            "asn": 7941
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "archiveofourown.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "104.21.15.63",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "172.67.161.194",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::6815:f3f",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3037::ac43:a1c2",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "archiveofourown.net",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.228.130.27",
-            "country": "ES",
-            "asn": 6830
-          },
-          {
-            "addr": "104.21.17.138",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "172.67.176.207",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2001::80f2:f59d"
-          },
-          {
-            "addr": "2606:4700:3030::6815:118a",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::ac43:b0cf",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "archiveofourown.org",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "104.20.8.2",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "104.20.9.2",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "199.59.148.246",
-            "country": "US",
-            "asn": 13414
-          },
-          {
-            "addr": "2606:4700:10::6814:802",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:10::6814:902",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2a03:2880:f12c:83:face:b00c:0:25de",
-            "country": "IE",
-            "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "archlinuxarm.org",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "50.116.36.110",
-            "country": "US",
-            "asn": 63949
-          },
-          {
-            "addr": "2600:3c02::f03c:93ff:fe4b:2f67",
-            "country": "US",
-            "asn": 63949
-          }
-        ],
-        "reach": "blocked"
       }
     ],
     "private": [
@@ -30869,5 +30868,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 36970
+  "multi_category_domains": 36979
 }
