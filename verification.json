@@ -30,7 +30,7 @@
     {
       "name": "golden",
       "ok": true,
-      "detail": "71/71 golden assertions"
+      "detail": "69/69 golden assertions"
     },
     {
       "name": "dead-residue",

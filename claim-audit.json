@@ -26860,11 +26860,6 @@
         "reach": "blocked"
       },
       {
-        "value": "airuniversity.af.edu",
-        "type": "domain",
-        "reach": "blocked"
-      },
-      {
         "value": "aisandbox-pa.googleapis.com",
         "type": "domain",
         "ips": [
@@ -30222,6 +30217,33 @@
           }
         ],
         "reach": "blocked"
+      },
+      {
+        "value": "archive-it.org",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "104.244.43.136",
+            "country": "US",
+            "asn": 54113
+          },
+          {
+            "addr": "207.241.225.8",
+            "country": "US",
+            "asn": 7941
+          },
+          {
+            "addr": "207.241.232.8",
+            "country": "US",
+            "asn": 7941
+          },
+          {
+            "addr": "2a03:2880:f10e:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "blocked"
       }
     ],
     "private": [
@@ -30846,5 +30868,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 37015
+  "multi_category_domains": 37017
 }
