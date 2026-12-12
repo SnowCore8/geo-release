@@ -265,9 +265,6 @@
       }
     }
   },
-  "warnings": [
-    "resolve: refreshed 2 of 2 queued domains (0 deferred)"
-  ],
   "journal": {
     "category": {
       "geoip:cn": 7692,
@@ -307,9 +304,7 @@
     },
     "resolve": {
       "candidates": 140850,
-      "fresh_skipped": 140848,
-      "queued": 2,
-      "updated": 2
+      "fresh_skipped": 140850
     },
     "source": {
       "asn:v4": 558196,
