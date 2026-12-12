@@ -21910,6 +21910,24 @@
         "reach": "blocked"
       },
       {
+        "value": "608.vip",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "0.0.0.0",
+            "tags": [
+              "private"
+            ]
+          },
+          {
+            "addr": "142.0.129.98",
+            "country": "US",
+            "asn": 54600
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
         "value": "60plusmilfs.com",
         "type": "domain",
         "ips": [
@@ -24547,6 +24565,52 @@
         "reach": "blocked"
       },
       {
+        "value": "aboluowang.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "0.0.0.0",
+            "tags": [
+              "private"
+            ]
+          },
+          {
+            "addr": "104.26.8.202",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "104.26.9.202",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.68.246",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "::"
+          },
+          {
+            "addr": "2606:4700:20::681a:8ca",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:20::681a:9ca",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:20::ac43:44f6",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
         "value": "about.gitlab.com",
         "type": "domain",
         "ips": [
@@ -24567,6 +24631,39 @@
           },
           {
             "addr": "2606:4700::6812:1d81",
+            "country": "US",
+            "asn": 13335
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "aboutporno.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "0.0.0.0",
+            "tags": [
+              "private"
+            ]
+          },
+          {
+            "addr": "104.21.2.2",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "172.67.128.113",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3035::ac43:8071",
+            "country": "US",
+            "asn": 13335
+          },
+          {
+            "addr": "2606:4700:3037::6815:202",
             "country": "US",
             "asn": 13335
           }
@@ -25251,6 +25348,18 @@
             "addr": "2404:6800:4008:c04::8b",
             "country": "AU",
             "asn": 15169
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "ads.xfastest.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "160.16.198.202",
+            "country": "JP",
+            "asn": 9370
           }
         ],
         "reach": "blocked"
@@ -26707,6 +26816,11 @@
         "reach": "blocked"
       },
       {
+        "value": "airuniversity.af.edu",
+        "type": "domain",
+        "reach": "blocked"
+      },
+      {
         "value": "aisandbox-pa.googleapis.com",
         "type": "domain",
         "ips": [
@@ -27208,6 +27322,24 @@
             "addr": "2a03:2880:f126:83:face:b00c:0:25de",
             "country": "IE",
             "asn": 32934
+          }
+        ],
+        "reach": "blocked"
+      },
+      {
+        "value": "alljapanesepass.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "0.0.0.0",
+            "tags": [
+              "private"
+            ]
+          },
+          {
+            "addr": "192.243.57.112",
+            "country": "NL",
+            "asn": 39572
           }
         ],
         "reach": "blocked"
@@ -30108,118 +30240,6 @@
           }
         ],
         "reach": "blocked"
-      },
-      {
-        "value": "ark.to",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "46.82.174.69",
-            "country": "DE",
-            "asn": 3320
-          },
-          {
-            "addr": "104.21.2.47",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "172.67.152.134",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::6815:22f",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::ac43:9886",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "arlmy.me",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "185.199.108.153",
-            "country": "US",
-            "asn": 54113
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "arma3.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "104.18.20.136",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "104.18.21.136",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2a03:2880:f134:83:face:b00c:0:25de",
-            "country": "IE",
-            "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "art1lib.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "54.235.210.28",
-            "country": "US",
-            "asn": 14618
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "arte.tv",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "34.49.135.196",
-            "country": "US",
-            "asn": 396982
-          },
-          {
-            "addr": "173.234.53.168",
-            "country": "US",
-            "asn": 395954
-          },
-          {
-            "addr": "2a03:2880:f11f:83:face:b00c:0:25de",
-            "country": "IE",
-            "asn": 32934
-          }
-        ],
-        "reach": "blocked"
-      },
-      {
-        "value": "artificialanalysis.ai",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "76.76.21.21",
-            "country": "US",
-            "asn": 16509
-          }
-        ],
-        "reach": "blocked"
       }
     ],
     "private": [
@@ -30844,5 +30864,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 40105
+  "multi_category_domains": 36964
 }
