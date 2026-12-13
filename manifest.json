@@ -57,8 +57,8 @@
         "bytes": 10826
       },
       "local:manual/mihomo-match.txt": {
-        "sha256": "c932447f4a27350842a735c6c468954c45f655f5cb0a97153285ee3a3ec62674",
-        "bytes": 47498
+        "sha256": "3c9a352502b33392d2f8f402d80929e0da5f9ea453402937ea00ace98b59d9a0",
+        "bytes": 47513
       },
       "rir:afrinic": {
         "sha256": "5549af71cfe1a4c7a204ad0cdd72b60d72366bbf2313f1e37b35eb4dc511001f",
@@ -87,9 +87,9 @@
     },
     "resolution": {
       "schema": 1,
-      "sha256": "b0470a49d374b74e6f23cb849ed9ad7f906377a6e3bff8cb96d411aa1012477e",
-      "total": 142771,
-      "ok": 108433,
+      "sha256": "a59dd493116addf79e27bef8a5c0d3b29b76f1217e5e925b03f5ee075d2b6881",
+      "total": 142772,
+      "ok": 108434,
       "missing": 34338
     },
     "probe": {
@@ -114,9 +114,9 @@
     },
     "geosite": {
       "cn": {
-        "entities": 88972,
+        "entities": 88973,
         "by_type": {
-          "domain": 88563,
+          "domain": 88564,
           "full": 409
         }
       },
@@ -207,15 +207,15 @@
     },
     "geosite-cn.mrs": {
       "kind": "mrs",
-      "bytes": 469916,
-      "sha256": "7e73252d36d021efda5a525fb27530c6702dde1b66afd23c2ff40492c255f025",
-      "entries": 88972
+      "bytes": 469743,
+      "sha256": "fc99bff389155c925bf87f42cd65f90929fa649ca3f5e184a05fa385eb1ea4f5",
+      "entries": 88973
     },
     "geosite-cn.srs": {
       "kind": "srs",
-      "bytes": 382388,
-      "sha256": "e5e90786d7b40993674cce89f4dce6e269d953a33ce0345285d86539b9972ac9",
-      "entries": 88972
+      "bytes": 382496,
+      "sha256": "722876c792c8e99a63443244f3c40144934bc4da2160cdb2d6abbbf75f6f57a1",
+      "entries": 88973
     },
     "geosite-geolocation-!cn.mrs": {
       "kind": "mrs",
@@ -255,10 +255,10 @@
     },
     "geosite.dat": {
       "kind": "dat-geosite",
-      "bytes": 2581976,
-      "sha256": "f6c6860886e8fee495f786053ca59651df1d5ae100813cc907c26e9a2d9c0f2a",
+      "bytes": 2581996,
+      "sha256": "10892f65f5e7f973afda7b4480d939cd74d282d23f12e450d2b095954eda6cb6",
       "categories": {
-        "cn": 88972,
+        "cn": 88973,
         "geolocation-!cn": 46115,
         "gfw": 5672,
         "private": 6
@@ -266,15 +266,14 @@
     }
   },
   "warnings": [
-    "resolve: refreshed 5 of 5 queued domains (0 deferred)",
-    "rir:apnic: mirror https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest failed: http 429 Too Many Requests"
+    "resolve: refreshed 228 of 228 queued domains (0 deferred)"
   ],
   "journal": {
     "category": {
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96455,
       "geoip:private": 18,
-      "geosite:cn": 88972,
+      "geosite:cn": 88973,
       "geosite:geolocation-!cn": 46115,
       "geosite:gfw": 5672,
       "geosite:private": 6
@@ -283,7 +282,7 @@
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96455,
       "geoip:private": 18,
-      "geosite:cn": 90192,
+      "geosite:cn": 90193,
       "geosite:geolocation-!cn": 47554,
       "geosite:gfw": 5922,
       "geosite:private": 6,
@@ -291,18 +290,15 @@
       "unresolvable": 162
     },
     "dead": {
-      "candidates": 140893,
-      "derived": 274,
+      "candidates": 140894,
+      "derived": 264,
       "geosite:gfw": 2,
-      "unknown": 33392
-    },
-    "fetch": {
-      "rir:apnic": 1
+      "unknown": 33402
     },
     "reach": {
       "blocked": 6494,
       "direct_ok": 31840,
-      "tested": 332
+      "tested": 331
     },
     "registry": {
       "asns": 86901,
@@ -310,10 +306,10 @@
       "tags": 2
     },
     "resolve": {
-      "candidates": 140893,
-      "fresh_skipped": 140888,
-      "queued": 5,
-      "updated": 5
+      "candidates": 140894,
+      "fresh_skipped": 140666,
+      "queued": 228,
+      "updated": 228
     },
     "source": {
       "asn:v4": 558196,
@@ -323,14 +319,14 @@
       "augment:loyalsoldier-gfw": 4470,
       "augment:operator-ip": 4140,
       "builtin:private": 25,
-      "domains": 141158,
+      "domains": 141159,
       "gfwlist": 4418,
       "local:manual/geoip-dual.txt": 6,
       "local:manual/geosite-cn.txt": 261,
       "local:manual/geosite-dual.txt": 10,
       "local:manual/geosite-gfw.txt": 6,
       "local:manual/geosite-proxy.txt": 548,
-      "local:manual/mihomo-match.txt": 1683,
+      "local:manual/mihomo-match.txt": 1684,
       "prefix_records": 1045437,
       "rir:afrinic": 7239,
       "rir:apnic": 75962,
