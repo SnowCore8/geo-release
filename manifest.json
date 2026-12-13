@@ -65,8 +65,8 @@
         "bytes": 496101
       },
       "rir:apnic": {
-        "sha256": "fd3ee5f9513a3752d8b5e8d0b75dfb5f084ad09215d75c6680f65938b61542c1",
-        "bytes": 4372139
+        "sha256": "77effcf9363eecf23ac207842cfaa695e157056ed52113092f1d5d518b2ffbf9",
+        "bytes": 4372293
       },
       "rir:arin": {
         "sha256": "6516f295cb958185ba3f67969115f50de62304a3ba1bad1e3c9dc8e71431b06b",
@@ -87,9 +87,9 @@
     },
     "resolution": {
       "schema": 1,
-      "sha256": "e97fce527f210f9966c788e6c36e1ed6195c22b49017c4687d749d54be62c255",
-      "total": 142770,
-      "ok": 108432,
+      "sha256": "b0470a49d374b74e6f23cb849ed9ad7f906377a6e3bff8cb96d411aa1012477e",
+      "total": 142771,
+      "ok": 108433,
       "missing": 34338
     },
     "probe": {
@@ -114,9 +114,9 @@
     },
     "geosite": {
       "cn": {
-        "entities": 88971,
+        "entities": 88972,
         "by_type": {
-          "domain": 88562,
+          "domain": 88563,
           "full": 409
         }
       },
@@ -207,15 +207,15 @@
     },
     "geosite-cn.mrs": {
       "kind": "mrs",
-      "bytes": 469934,
-      "sha256": "69ff2f916ceb0cf68ebbb2a58d957eb2178c481b5aacc21bc4e6c6c199541d63",
-      "entries": 88971
+      "bytes": 469916,
+      "sha256": "7e73252d36d021efda5a525fb27530c6702dde1b66afd23c2ff40492c255f025",
+      "entries": 88972
     },
     "geosite-cn.srs": {
       "kind": "srs",
-      "bytes": 382279,
-      "sha256": "99caf8aa8fe0d9352c6bbcf9c00d3161500b82999894b58d9b63a9a9d9270dab",
-      "entries": 88971
+      "bytes": 382388,
+      "sha256": "e5e90786d7b40993674cce89f4dce6e269d953a33ce0345285d86539b9972ac9",
+      "entries": 88972
     },
     "geosite-geolocation-!cn.mrs": {
       "kind": "mrs",
@@ -255,10 +255,10 @@
     },
     "geosite.dat": {
       "kind": "dat-geosite",
-      "bytes": 2581951,
-      "sha256": "961edca3e854b056e9cd86dc998fb469d2848eb6630ff8be0cf6117152194ff6",
+      "bytes": 2581976,
+      "sha256": "f6c6860886e8fee495f786053ca59651df1d5ae100813cc907c26e9a2d9c0f2a",
       "categories": {
-        "cn": 88971,
+        "cn": 88972,
         "geolocation-!cn": 46115,
         "gfw": 5672,
         "private": 6
@@ -266,18 +266,15 @@
     }
   },
   "warnings": [
-    "resolve: refreshed 248 of 248 queued domains (0 deferred)",
-    "rir:apnic: download failed (Get \"https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-apnic-latest",
-    "rir:apnic: mirror https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
-    "rir:apnic: mirror https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
-    "rir:apnic: mirror https://ftp.ripe.net/pub/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.ripe.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de"
+    "resolve: refreshed 5 of 5 queued domains (0 deferred)",
+    "rir:apnic: mirror https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest failed: http 429 Too Many Requests"
   ],
   "journal": {
     "category": {
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96455,
       "geoip:private": 18,
-      "geosite:cn": 88971,
+      "geosite:cn": 88972,
       "geosite:geolocation-!cn": 46115,
       "geosite:gfw": 5672,
       "geosite:private": 6
@@ -286,7 +283,7 @@
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96455,
       "geoip:private": 18,
-      "geosite:cn": 90191,
+      "geosite:cn": 90192,
       "geosite:geolocation-!cn": 47554,
       "geosite:gfw": 5922,
       "geosite:private": 6,
@@ -294,15 +291,18 @@
       "unresolvable": 162
     },
     "dead": {
-      "candidates": 140892,
-      "derived": 272,
+      "candidates": 140893,
+      "derived": 274,
       "geosite:gfw": 2,
-      "unknown": 33394
+      "unknown": 33392
+    },
+    "fetch": {
+      "rir:apnic": 1
     },
     "reach": {
       "blocked": 6494,
       "direct_ok": 31840,
-      "tested": 348
+      "tested": 332
     },
     "registry": {
       "asns": 86901,
@@ -310,10 +310,10 @@
       "tags": 2
     },
     "resolve": {
-      "candidates": 140892,
-      "fresh_skipped": 140644,
-      "queued": 248,
-      "updated": 248
+      "candidates": 140893,
+      "fresh_skipped": 140888,
+      "queued": 5,
+      "updated": 5
     },
     "source": {
       "asn:v4": 558196,
@@ -323,17 +323,17 @@
       "augment:loyalsoldier-gfw": 4470,
       "augment:operator-ip": 4140,
       "builtin:private": 25,
-      "domains": 141157,
+      "domains": 141158,
       "gfwlist": 4418,
       "local:manual/geoip-dual.txt": 6,
       "local:manual/geosite-cn.txt": 261,
       "local:manual/geosite-dual.txt": 10,
       "local:manual/geosite-gfw.txt": 6,
       "local:manual/geosite-proxy.txt": 548,
-      "local:manual/mihomo-match.txt": 1682,
-      "prefix_records": 1045434,
+      "local:manual/mihomo-match.txt": 1683,
+      "prefix_records": 1045437,
       "rir:afrinic": 7239,
-      "rir:apnic": 75959,
+      "rir:apnic": 75962,
       "rir:arin": 89048,
       "rir:lacnic": 34141,
       "rir:ripe": 128051,
