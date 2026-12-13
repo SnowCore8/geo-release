@@ -24197,16 +24197,6 @@
             "addr": "99.83.223.161",
             "country": "US",
             "asn": 16509
-          },
-          {
-            "addr": "104.244.43.231",
-            "country": "US",
-            "asn": 54113
-          },
-          {
-            "addr": "2a03:2880:f10e:83:face:b00c:0:25de",
-            "country": "IE",
-            "asn": 32934
           }
         ],
         "reach": "blocked"
@@ -30361,7 +30351,7 @@
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4003:c04::8b",
+            "addr": "2404:6800:4003:c04::71",
             "country": "AU",
             "asn": 15169
           }
@@ -31334,5 +31324,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 37217
+  "multi_category_domains": 37220
 }
