@@ -57,8 +57,8 @@
         "bytes": 10826
       },
       "local:manual/mihomo-match.txt": {
-        "sha256": "aeb022614794c355550c7b035241dfa99606ad47a5004f9150cab844df28f8c5",
-        "bytes": 52136
+        "sha256": "cd481199bf80265a1cb7ed79080f362a32e5ae79db968534a83c5e2becd836f4",
+        "bytes": 52174
       },
       "rir:afrinic": {
         "sha256": "02a80d63b879d0ce9b7d1179ae7e430c3b7a6f275c79be3df5c728291800cfec",
@@ -87,16 +87,16 @@
     },
     "resolution": {
       "schema": 1,
-      "sha256": "80a4235afe701ddc6212c2e2402fdf0a4886a059d597e604e0ea8b4cfff046fa",
-      "total": 143525,
-      "ok": 107513,
-      "missing": 36012
+      "sha256": "182226ede76f703eaf87d66f8ba4934108105bd5e8c5d952ab07e6fd96616485",
+      "total": 143530,
+      "ok": 107565,
+      "missing": 35965
     },
     "probe": {
       "schema": 1,
-      "sha256": "92e4f8ee0fa512612ad88c862448563506f497c7f89b5de4ce861552d4564870",
-      "total": 51582,
-      "ok": 51582,
+      "sha256": "11375254422d18ae0ad1110f300e83ecba5e061308d5d8633e8dd1a14e4c13db",
+      "total": 51587,
+      "ok": 51587,
       "missing": 0
     }
   },
@@ -114,17 +114,17 @@
     },
     "geosite": {
       "cn": {
-        "entities": 88445,
+        "entities": 88465,
         "by_type": {
-          "domain": 88051,
+          "domain": 88071,
           "full": 394
         },
         "dead_removed": 15
       },
       "geolocation-!cn": {
-        "entities": 45924,
+        "entities": 45951,
         "by_type": {
-          "domain": 45507,
+          "domain": 45534,
           "full": 417
         },
         "dead_removed": 13
@@ -158,8 +158,8 @@
     },
     "claim-audit.json": {
       "kind": "audit",
-      "bytes": 572855,
-      "sha256": "fba25308612055d349e41b71828d16f0e8e3069e6ae6073e4270a36d63d92317"
+      "bytes": 573088,
+      "sha256": "efe945d80eb692e59b8e0b6a3342981821d33d652eeeeb78f7b229255ee3f42d"
     },
     "geoip-cn.mrs": {
       "kind": "mrs",
@@ -209,38 +209,38 @@
     },
     "geosite-cn.mrs": {
       "kind": "mrs",
-      "bytes": 468240,
-      "sha256": "e055afd807f8cb4dcd28cc6db0266f47a58501d83dd72f40b8f33df15f963d60",
-      "entries": 88445
+      "bytes": 468314,
+      "sha256": "1e96cf852b008df74eb165bcb98e0b6f2e8d8c37c30ad4666f40bab858892d79",
+      "entries": 88465
     },
     "geosite-cn.srs": {
       "kind": "srs",
-      "bytes": 381092,
-      "sha256": "e75ce5fc58b5e262914e294e83bb914aae45f9507c2396208497fe2643543cc5",
-      "entries": 88445
+      "bytes": 381167,
+      "sha256": "f6c2719045424b2e9223cc03a233e350b2a8ab877eadc1fa05c950bf3768b5d8",
+      "entries": 88465
     },
     "geosite-geolocation-!cn.mrs": {
       "kind": "mrs",
-      "bytes": 285927,
-      "sha256": "a049b235df7748b5f6a482191fc5045664b45c008dda06ff7a217613a74ed033",
-      "entries": 45924
+      "bytes": 286005,
+      "sha256": "7e56b010fc142063fb2fae9677f1816d6034bbade9f7de2c34899f1fcb829ba0",
+      "entries": 45951
     },
     "geosite-geolocation-!cn.srs": {
       "kind": "srs",
-      "bytes": 240994,
-      "sha256": "d090aa0df44e60dd1f551e59a2053da4d247055dfddbd44c1790316a7658c2c8",
-      "entries": 45924
+      "bytes": 241011,
+      "sha256": "c24614b2284f1579c2e1f7aca1ea5a9008f9a0ab51e2b34307b1c659f96cbdab",
+      "entries": 45951
     },
     "geosite-gfw.mrs": {
       "kind": "mrs",
-      "bytes": 45552,
-      "sha256": "ab6bdeebc68129032a663a3b51fd66ad47a64f674050c99a6dcdd39a8b760212",
+      "bytes": 45548,
+      "sha256": "b9f07b8ee5d67f3c644cb102eb67a25a91fbf33623f00c3342ca7122523e8af9",
       "entries": 5669
     },
     "geosite-gfw.srs": {
       "kind": "srs",
-      "bytes": 38989,
-      "sha256": "de69d093a4cc048197af64c450c6a59e49d19a5ab390d11c838ce5f9b4e95ff8",
+      "bytes": 39000,
+      "sha256": "cda652a35f9f9bca3d4a45ef82b342985410caf00c3589a45a4ee07da0e20baa",
       "entries": 5669
     },
     "geosite-private.mrs": {
@@ -257,26 +257,26 @@
     },
     "geosite.dat": {
       "kind": "dat-geosite",
-      "bytes": 2572203,
-      "sha256": "4b78e6cf2c6b460565c42269253c8b0b4b75be52073547d304c17f2b52d3a7a0",
+      "bytes": 2573060,
+      "sha256": "32338e8aba82f25849e79c9fee124ad221ade82ea45bdfce5a4460004fce3d75",
       "categories": {
-        "cn": 88445,
-        "geolocation-!cn": 45924,
+        "cn": 88465,
+        "geolocation-!cn": 45951,
         "gfw": 5669,
         "private": 6
       }
     }
   },
   "warnings": [
-    "resolve: refreshed 5000 of 5000 queued domains (2929 deferred)"
+    "resolve: refreshed 5000 of 5000 queued domains (2107 deferred)"
   ],
   "journal": {
     "category": {
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96456,
       "geoip:private": 18,
-      "geosite:cn": 88445,
-      "geosite:geolocation-!cn": 45924,
+      "geosite:cn": 88465,
+      "geosite:geolocation-!cn": 45951,
       "geosite:gfw": 5669,
       "geosite:private": 6
     },
@@ -284,25 +284,25 @@
       "geoip:cn": 7691,
       "geoip:geolocation-!cn": 96456,
       "geoip:private": 18,
-      "geosite:cn": 89654,
-      "geosite:geolocation-!cn": 47384,
+      "geosite:cn": 89674,
+      "geosite:geolocation-!cn": 47412,
       "geosite:gfw": 5927,
       "geosite:private": 6,
-      "multi_category": 36953,
+      "multi_category": 36962,
       "unresolvable": 162
     },
     "dead": {
-      "candidates": 141040,
-      "derived": 1632,
+      "candidates": 141042,
+      "derived": 1631,
       "geosite:cn": 15,
       "geosite:geolocation-!cn": 13,
       "geosite:gfw": 10,
       "protected": 2,
-      "unknown": 33270
+      "unknown": 33224
     },
     "reach": {
       "blocked": 6501,
-      "direct_ok": 32148,
+      "direct_ok": 32151,
       "tested": 306
     },
     "registry": {
@@ -311,9 +311,9 @@
       "tags": 2
     },
     "resolve": {
-      "candidates": 141040,
-      "deferred": 2929,
-      "fresh_skipped": 133111,
+      "candidates": 141042,
+      "deferred": 2107,
+      "fresh_skipped": 133935,
       "queued": 5000,
       "updated": 5000
     },
@@ -325,14 +325,14 @@
       "augment:loyalsoldier-gfw": 4470,
       "augment:operator-ip": 4139,
       "builtin:private": 25,
-      "domains": 141305,
+      "domains": 141307,
       "gfwlist": 4418,
       "local:manual/geoip-dual.txt": 6,
       "local:manual/geosite-cn.txt": 261,
       "local:manual/geosite-dual.txt": 10,
       "local:manual/geosite-gfw.txt": 6,
       "local:manual/geosite-proxy.txt": 548,
-      "local:manual/mihomo-match.txt": 1904,
+      "local:manual/mihomo-match.txt": 1906,
       "prefix_records": 1045440,
       "rir:afrinic": 7239,
       "rir:apnic": 75963,
