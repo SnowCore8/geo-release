@@ -906,6 +906,13 @@
       {
         "value": "01.org",
         "type": "domain",
+        "ips": [
+          {
+            "addr": "13.91.95.74",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
         "reach": "direct"
       },
       {
@@ -919,6 +926,11 @@
             "tags": [
               "china-announced"
             ]
+          },
+          {
+            "addr": "2401:3480:3000:4::6a4b:af60",
+            "country": "CN",
+            "asn": 58466
           }
         ],
         "reach": "direct"
@@ -1050,7 +1062,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "220.181.141.186",
+            "addr": "220.181.141.175",
             "country": "CN",
             "asn": 23724,
             "tags": [
@@ -1105,8 +1117,8 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "8.134.216.199",
-            "country": "SG",
+            "addr": "121.43.194.56",
+            "country": "CN",
             "asn": 37963,
             "tags": [
               "china-announced"
@@ -1443,7 +1455,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "124.232.159.164",
+            "addr": "124.232.159.166",
             "country": "CN",
             "asn": 63835,
             "tags": [
@@ -1483,6 +1495,13 @@
       {
         "value": "020h.com",
         "type": "domain",
+        "ips": [
+          {
+            "addr": "192.238.142.153",
+            "country": "US",
+            "asn": 138995
+          }
+        ],
         "reach": "direct"
       },
       {
@@ -1837,6 +1856,20 @@
         "ips": [
           {
             "addr": "121.41.10.44",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ]
+      },
+      {
+        "value": "021tk.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "47.101.177.58",
             "country": "CN",
             "asn": 37963,
             "tags": [
@@ -2842,65 +2875,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "103.151.149.13",
+            "addr": "118.183.246.102",
             "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.14",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.15",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.16",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.17",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.18",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.19",
-            "country": "CN",
-            "asn": 4808,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "103.151.149.20",
-            "country": "CN",
-            "asn": 4808,
+            "asn": 141998,
             "tags": [
               "china-announced"
             ]
@@ -3456,32 +3433,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.152.14.83",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.145",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.146",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.147",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.156.73",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.156.74",
+            "addr": "43.175.119.223",
             "country": "SG",
             "asn": 139341
           }
@@ -3632,11 +3584,6 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "2408:8710:20:11a1::c3",
-            "country": "CN",
-            "asn": 4837
-          },
-          {
             "addr": "2408:8719:100:b6::3f",
             "country": "CN",
             "asn": 4837
@@ -3648,6 +3595,11 @@
           },
           {
             "addr": "2408:8720:800:514:5e::4d",
+            "country": "CN",
+            "asn": 4837
+          },
+          {
+            "addr": "2408:8720:806:300:70::14",
             "country": "CN",
             "asn": 4837
           },
@@ -3667,12 +3619,12 @@
             "asn": 4837
           },
           {
-            "addr": "2408:8764:22:1f:70::1f",
+            "addr": "2408:8766:0:101c:40::7",
             "country": "CN",
             "asn": 4837
           },
           {
-            "addr": "2408:8766:0:101c:40::7",
+            "addr": "2408:876a:1000:24:37::e",
             "country": "CN",
             "asn": 4837
           }
@@ -3959,65 +3911,65 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "159.226.227.20",
+            "addr": "112.45.32.36",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.27",
+            "addr": "112.45.32.37",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.28",
+            "addr": "112.45.32.38",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.29",
+            "addr": "112.45.32.39",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.30",
+            "addr": "112.45.32.40",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.31",
+            "addr": "112.45.32.41",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.64",
+            "addr": "112.45.32.42",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "159.226.227.65",
+            "addr": "112.45.32.43",
             "country": "CN",
-            "asn": 7497,
+            "asn": 139080,
             "tags": [
               "china-announced"
             ]
@@ -4565,9 +4517,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "117.163.55.136",
+            "addr": "124.95.190.176",
             "country": "CN",
-            "asn": 56045,
+            "asn": 4837,
             "tags": [
               "china-announced"
             ]
@@ -4756,20 +4708,6 @@
             "addr": "101.43.50.117",
             "country": "CN",
             "asn": 45090,
-            "tags": [
-              "china-announced"
-            ]
-          }
-        ]
-      },
-      {
-        "value": "0572home.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "114.55.61.236",
-            "country": "CN",
-            "asn": 37963,
             "tags": [
               "china-announced"
             ]
@@ -6264,7 +6202,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "124.232.159.164",
+            "addr": "124.232.159.167",
             "country": "CN",
             "asn": 63835,
             "tags": [
@@ -6390,11 +6328,6 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.152.22.80",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
             "addr": "43.152.43.117",
             "country": "SG",
             "asn": 139341
@@ -6436,11 +6369,6 @@
           },
           {
             "addr": "43.174.171.101",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.175.36.11",
             "country": "SG",
             "asn": 139341
           },
@@ -6521,65 +6449,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "222.192.187.166",
+            "addr": "222.217.94.74",
             "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.167",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.168",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.169",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.170",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.171",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.172",
-            "country": "CN",
-            "asn": 4538,
-            "tags": [
-              "china-announced"
-            ]
-          },
-          {
-            "addr": "222.192.187.173",
-            "country": "CN",
-            "asn": 4538,
+            "asn": 137693,
             "tags": [
               "china-announced"
             ]
@@ -6865,6 +6737,16 @@
       {
         "value": "0772fang.com",
         "type": "domain",
+        "ips": [
+          {
+            "addr": "8.129.39.129",
+            "country": "SG",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
         "reach": "direct"
       },
       {
@@ -7371,65 +7253,65 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "211.101.197.55",
+            "addr": "103.63.246.83",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.56",
+            "addr": "103.63.246.84",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.57",
+            "addr": "103.63.246.85",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.58",
+            "addr": "103.63.246.86",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.59",
+            "addr": "103.63.246.87",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.60",
+            "addr": "103.63.246.88",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.61",
+            "addr": "103.63.246.89",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
           },
           {
-            "addr": "211.101.197.62",
+            "addr": "103.63.246.90",
             "country": "CN",
-            "asn": 4837,
+            "asn": 63701,
             "tags": [
               "china-announced"
             ]
@@ -8369,6 +8251,13 @@
       {
         "value": "01.org",
         "type": "domain",
+        "ips": [
+          {
+            "addr": "13.91.95.74",
+            "country": "US",
+            "asn": 8075
+          }
+        ],
         "reach": "direct"
       },
       {
@@ -8382,6 +8271,11 @@
             "tags": [
               "china-announced"
             ]
+          },
+          {
+            "addr": "2401:3480:3000:4::6a4b:af60",
+            "country": "CN",
+            "asn": 58466
           }
         ],
         "reach": "direct"
@@ -8481,8 +8375,8 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "8.134.216.199",
-            "country": "SG",
+            "addr": "121.43.194.56",
+            "country": "CN",
             "asn": 37963,
             "tags": [
               "china-announced"
@@ -8672,6 +8566,18 @@
           }
         ],
         "reach": "inconclusive"
+      },
+      {
+        "value": "020h.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "192.238.142.153",
+            "country": "US",
+            "asn": 138995
+          }
+        ],
+        "reach": "direct"
       },
       {
         "value": "020xue.com",
@@ -9417,32 +9323,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.152.14.83",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.145",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.146",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.152.147",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.156.73",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.168.156.74",
+            "addr": "43.175.119.223",
             "country": "SG",
             "asn": 139341
           }
@@ -9979,8 +9860,8 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "144.24.72.253",
-            "country": "SE",
+            "addr": "146.56.98.47",
+            "country": "JP",
             "asn": 31898
           }
         ],
@@ -10328,11 +10209,6 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.152.22.80",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
             "addr": "43.152.43.117",
             "country": "SG",
             "asn": 139341
@@ -10374,11 +10250,6 @@
           },
           {
             "addr": "43.174.171.101",
-            "country": "SG",
-            "asn": 139341
-          },
-          {
-            "addr": "43.175.36.11",
             "country": "SG",
             "asn": 139341
           },
@@ -10507,6 +10378,21 @@
             "addr": "81.71.135.153",
             "country": "CN",
             "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "0772fang.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.129.39.129",
+            "country": "SG",
+            "asn": 37963,
             "tags": [
               "china-announced"
             ]
@@ -14164,23 +14050,6 @@
         "reach": "inconclusive"
       },
       {
-        "value": "110xnxx.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.240.182.55",
-            "country": "IN",
-            "asn": 134450
-          },
-          {
-            "addr": "2a03:2880:f107:83:face:b00c:0:25de",
-            "country": "IE",
-            "asn": 32934
-          }
-        ],
-        "reach": "inconclusive"
-      },
-      {
         "value": "1111mode.xyz",
         "type": "domain",
         "ips": [
@@ -14446,7 +14315,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "212.92.104.7",
+            "addr": "212.92.104.122",
             "country": "NL",
             "asn": 43350
           }
@@ -14596,7 +14465,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "23.136.252.9",
+            "addr": "23.136.252.18",
             "country": "US",
             "asn": 402139
           }
@@ -14694,12 +14563,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.109.129.148",
+            "addr": "43.109.129.215",
             "country": "SG",
             "asn": 24429
           },
           {
-            "addr": "2404:2280:1c8:0:3::22",
+            "addr": "2404:2280:1c8:0:3::20",
             "country": "SG",
             "asn": 24429
           }
@@ -14811,9 +14680,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "23.225.71.17",
+            "addr": "154.37.153.69",
             "country": "US",
-            "asn": 40065
+            "asn": 979
           }
         ],
         "reach": "direct"
@@ -14840,7 +14709,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.109.129.176",
+            "addr": "43.109.129.215",
             "country": "SG",
             "asn": 24429
           },
@@ -15160,7 +15029,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "43.109.129.183",
+            "addr": "43.109.129.216",
             "country": "SG",
             "asn": 24429
           },
@@ -15525,9 +15394,33 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "8.147.223.100",
-            "country": "SG",
-            "asn": 37963,
+            "addr": "123.184.152.249",
+            "country": "CN",
+            "asn": 4134,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "123.184.152.250",
+            "country": "CN",
+            "asn": 4134,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "123.184.152.251",
+            "country": "CN",
+            "asn": 4134,
+            "tags": [
+              "china-announced"
+            ]
+          },
+          {
+            "addr": "123.184.152.252",
+            "country": "CN",
+            "asn": 4134,
             "tags": [
               "china-announced"
             ]
@@ -16004,6 +15897,23 @@
         "reach": "direct"
       },
       {
+        "value": "12vpn.net",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "64.13.192.74",
+            "country": "US",
+            "asn": 26496
+          },
+          {
+            "addr": "2a03:2880:f102:183:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
+          }
+        ],
+        "reach": "inconclusive"
+      },
+      {
         "value": "130014.xyz",
         "type": "domain",
         "ips": [
@@ -16208,60 +16118,6 @@
           },
           {
             "addr": "2606:4700:3033::ac43:ba31",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "1337x.to",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "104.21.40.193",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "172.67.188.67",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3030::ac43:bc43",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::6815:28c1",
-            "country": "US",
-            "asn": 13335
-          }
-        ],
-        "reach": "direct"
-      },
-      {
-        "value": "1337x.tw",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "104.21.92.70",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "172.67.188.157",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3031::6815:5c46",
-            "country": "US",
-            "asn": 13335
-          },
-          {
-            "addr": "2606:4700:3033::ac43:bc9d",
             "country": "US",
             "asn": 13335
           }
@@ -16795,7 +16651,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "95.40.185.219",
+            "addr": "16.162.249.98",
             "country": "US",
             "asn": 16509
           }
@@ -17572,12 +17428,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "74.125.23.110",
+            "addr": "142.250.71.183",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4008:c02::6e",
+            "addr": "2404:6800:4005:822::2017",
             "country": "AU",
             "asn": 15169
           }
@@ -17589,12 +17445,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "74.125.23.110",
+            "addr": "142.250.71.183",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4008:c02::6e",
+            "addr": "2404:6800:4005:822::2017",
             "country": "AU",
             "asn": 15169
           }
@@ -18009,6 +17865,11 @@
         "type": "domain",
         "ips": [
           {
+            "addr": "13.75.73.254",
+            "country": "US",
+            "asn": 8075
+          },
+          {
             "addr": "20.24.67.221",
             "country": "US",
             "asn": 8075
@@ -18163,7 +18024,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "38.47.246.71",
+            "addr": "206.119.83.34",
             "country": "US",
             "asn": 140227
           }
@@ -18638,12 +18499,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "216.150.1.193",
+            "addr": "216.150.1.129",
             "country": "US",
             "asn": 16509
           },
           {
-            "addr": "216.150.16.193",
+            "addr": "216.150.16.129",
             "country": "US",
             "asn": 16509
           }
@@ -18935,7 +18796,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "38.47.246.71",
+            "addr": "206.119.83.34",
             "country": "US",
             "asn": 140227
           }
@@ -20211,7 +20072,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "8.130.51.243",
+            "addr": "8.130.26.96",
             "country": "SG",
             "asn": 37963,
             "tags": [
@@ -20219,7 +20080,7 @@
             ]
           },
           {
-            "addr": "8.130.131.158",
+            "addr": "8.130.211.193",
             "country": "SG",
             "asn": 37963,
             "tags": [
@@ -21392,7 +21253,7 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "23.56.24.139",
+            "addr": "23.15.140.132",
             "country": "US",
             "asn": 16625
           }
@@ -21989,12 +21850,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.46",
+            "addr": "142.250.197.110",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:80a::200e",
+            "addr": "2404:6800:4005:812::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -22006,12 +21867,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.196",
+            "addr": "142.250.198.164",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:80a::2004",
+            "addr": "2404:6800:4005:804::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -22121,12 +21982,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.36",
+            "addr": "142.250.199.228",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:826::2004",
+            "addr": "2404:6800:4005:80a::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -22138,12 +21999,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.174",
+            "addr": "142.250.198.206",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:805::200e",
+            "addr": "2404:6800:4005:80a::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -22155,12 +22016,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.206",
+            "addr": "142.250.198.174",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:812::200e",
+            "addr": "2404:6800:4005:827::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -22172,12 +22033,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.199.228",
+            "addr": "142.250.197.228",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:827::2004",
+            "addr": "2404:6800:4005:825::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -22627,7 +22488,7 @@
             "asn": 32934
           },
           {
-            "addr": "2a03:2880:f386:8d:face:b00c:0:2",
+            "addr": "2a03:2880:f31a:8d:face:b00c:0:2",
             "country": "IE",
             "asn": 32934
           }
@@ -22673,12 +22534,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.71.174",
+            "addr": "142.250.198.46",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:806::200e",
+            "addr": "2404:6800:4005:826::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -22725,17 +22586,17 @@
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4008:c06::71",
+            "addr": "2404:6800:4008:c06::65",
+            "country": "AU",
+            "asn": 15169
+          },
+          {
+            "addr": "2404:6800:4008:c06::66",
             "country": "AU",
             "asn": 15169
           },
           {
             "addr": "2404:6800:4008:c06::8a",
-            "country": "AU",
-            "asn": 15169
-          },
-          {
-            "addr": "2404:6800:4008:c06::8b",
             "country": "AU",
             "asn": 15169
           }
@@ -23057,12 +22918,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.197.46",
+            "addr": "142.250.198.174",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:81f::200e",
+            "addr": "2404:6800:4005:806::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -23447,12 +23308,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.199.238",
+            "addr": "142.250.199.206",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:827::200e",
+            "addr": "2404:6800:4005:81b::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -23686,12 +23547,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.71.174",
+            "addr": "142.250.197.46",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:806::200e",
+            "addr": "2404:6800:4005:81f::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -23752,12 +23613,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.197.234",
+            "addr": "142.250.198.42",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:81b::200a",
+            "addr": "2404:6800:4005:822::200a",
             "country": "AU",
             "asn": 15169
           }
@@ -24313,12 +24174,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.142",
+            "addr": "142.250.199.206",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:804::200e",
+            "addr": "2404:6800:4005:81b::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -24445,12 +24306,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "57.144.64.141",
+            "addr": "31.13.82.1",
             "country": "IE",
             "asn": 32934
           },
           {
-            "addr": "2a03:2880:f31a:8d:face:b00c:0:2",
+            "addr": "2a03:2880:f386:8d:face:b00c:0:2",
             "country": "IE",
             "asn": 32934
           }
@@ -24462,7 +24323,7 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.199.78",
+            "addr": "142.250.199.206",
             "country": "US",
             "asn": 15169
           },
@@ -24573,12 +24434,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.196",
+            "addr": "142.250.199.196",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:806::2004",
+            "addr": "2404:6800:4005:81b::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -24590,12 +24451,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.199.78",
+            "addr": "142.250.197.46",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:81a::200e",
+            "addr": "2404:6800:4005:81f::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -25066,12 +24927,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.198.161",
+            "addr": "142.250.197.65",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:805::2001",
+            "addr": "2404:6800:4005:821::2001",
             "country": "AU",
             "asn": 15169
           }
@@ -25268,12 +25129,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.197.100",
+            "addr": "142.250.197.132",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:812::2004",
+            "addr": "2404:6800:4005:822::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -25285,12 +25146,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.36",
+            "addr": "142.250.197.228",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:826::2004",
+            "addr": "2404:6800:4005:825::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -25319,12 +25180,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.197.68",
+            "addr": "142.250.198.164",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:821::2004",
+            "addr": "2404:6800:4005:805::2004",
             "country": "AU",
             "asn": 15169
           }
@@ -25547,37 +25408,37 @@
         "type": "full",
         "ips": [
           {
-            "addr": "203.66.32.72",
+            "addr": "203.66.32.74",
             "country": "TW",
             "asn": 3462
           },
           {
-            "addr": "203.66.32.77",
+            "addr": "203.66.34.8",
             "country": "TW",
             "asn": 3462
           },
           {
-            "addr": "203.66.32.133",
-            "country": "TW",
-            "asn": 3462
-          },
-          {
-            "addr": "203.66.32.168",
-            "country": "TW",
-            "asn": 3462
-          },
-          {
-            "addr": "203.66.32.196",
-            "country": "TW",
-            "asn": 3462
-          },
-          {
-            "addr": "203.66.32.204",
+            "addr": "203.66.34.14",
             "country": "TW",
             "asn": 3462
           },
           {
             "addr": "203.66.35.1",
+            "country": "TW",
+            "asn": 3462
+          },
+          {
+            "addr": "203.66.35.5",
+            "country": "TW",
+            "asn": 3462
+          },
+          {
+            "addr": "203.66.35.7",
+            "country": "TW",
+            "asn": 3462
+          },
+          {
+            "addr": "203.66.35.66",
             "country": "TW",
             "asn": 3462
           },
@@ -25748,17 +25609,17 @@
         "type": "full",
         "ips": [
           {
-            "addr": "210.0.154.16",
-            "country": "HK",
-            "asn": 9304
+            "addr": "17.253.85.136",
+            "country": "US",
+            "asn": 6185
           },
           {
-            "addr": "2403:300:a0a:f000::140",
+            "addr": "2403:300:a0a:f000::132",
             "country": "SG",
             "asn": 6185
           },
           {
-            "addr": "2403:300:a0a:f000::142",
+            "addr": "2403:300:a0a:f000::141",
             "country": "SG",
             "asn": 6185
           }
@@ -25848,12 +25709,12 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.199.78",
+            "addr": "142.250.197.142",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:825::200e",
+            "addr": "2404:6800:4005:81f::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -25865,7 +25726,7 @@
         "type": "full",
         "ips": [
           {
-            "addr": "142.250.198.202",
+            "addr": "142.250.198.138",
             "country": "US",
             "asn": 15169
           },
@@ -25969,12 +25830,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.197.142",
+            "addr": "142.250.198.174",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:806::200e",
+            "addr": "2404:6800:4005:805::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -26008,12 +25869,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.46",
+            "addr": "142.250.199.78",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:812::200e",
+            "addr": "2404:6800:4005:81a::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -26728,5 +26589,5 @@
   },
   "unresolved": 0,
   "unresolvable": 162,
-  "multi_category_domains": 36962
+  "multi_category_domains": 36979
 }
