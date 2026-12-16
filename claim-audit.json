@@ -24501,12 +24501,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "57.144.64.141",
+            "addr": "57.144.134.141",
             "country": "IE",
             "asn": 32934
           },
           {
-            "addr": "2a03:2880:f31a:8d:face:b00c:0:2",
+            "addr": "2a03:2880:f00f:1:face:b00c:0:1",
             "country": "IE",
             "asn": 32934
           }
@@ -26830,5 +26830,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37027
+  "multi_category_domains": 37029
 }
