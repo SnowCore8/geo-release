@@ -940,11 +940,6 @@
             "tags": [
               "china-announced"
             ]
-          },
-          {
-            "addr": "2401:3480:3000:4::6a4b:af60",
-            "country": "CN",
-            "asn": 58466
           }
         ],
         "reach": "direct"
@@ -8269,11 +8264,6 @@
             "tags": [
               "china-announced"
             ]
-          },
-          {
-            "addr": "2401:3480:3000:4::6a4b:af60",
-            "country": "CN",
-            "asn": 58466
           }
         ],
         "reach": "direct"
@@ -27070,5 +27060,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37040
+  "multi_category_domains": 37039
 }
