@@ -14333,9 +14333,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "192.157.56.140",
-            "country": "US",
-            "asn": 55286
+            "addr": "212.92.104.9",
+            "country": "NL",
+            "asn": 43350
           }
         ],
         "reach": "direct"
@@ -27124,5 +27124,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37030
+  "multi_category_domains": 37042
 }
