@@ -17957,6 +17957,16 @@
             "addr": "54.235.210.28",
             "country": "US",
             "asn": 14618
+          },
+          {
+            "addr": "103.252.115.59",
+            "country": "SG",
+            "asn": 13414
+          },
+          {
+            "addr": "2a03:2880:f126:83:face:b00c:0:25de",
+            "country": "IE",
+            "asn": 32934
           }
         ],
         "reach": "blocked"
@@ -23613,9 +23623,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "64.31.3.234",
+            "addr": "172.241.213.96",
             "country": "US",
-            "asn": 46475
+            "asn": 395954
           }
         ],
         "reach": "blocked"
@@ -24290,7 +24300,7 @@
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:81b::200e",
+            "addr": "2404:6800:4005:80a::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -27253,5 +27263,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37300
+  "multi_category_domains": 37302
 }
