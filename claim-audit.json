@@ -14658,11 +14658,6 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "20.189.96.94",
-            "country": "US",
-            "asn": 8075
-          },
-          {
             "addr": "38.162.125.120",
             "country": "US",
             "asn": 18186
@@ -21899,12 +21894,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "23.207.217.138",
+            "addr": "23.200.156.133",
             "country": "US",
             "asn": 20940
           },
           {
-            "addr": "23.207.217.195",
+            "addr": "23.200.156.150",
             "country": "US",
             "asn": 20940
           }
@@ -22882,20 +22877,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.197.110",
+            "addr": "142.250.197.78",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "157.240.7.20",
-            "country": "US",
-            "asn": 32934
-          },
-          {
-            "addr": "2001::1"
-          },
-          {
-            "addr": "2404:6800:4005:812::200e",
+            "addr": "2404:6800:4005:81a::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -23418,11 +23405,11 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "57.145.12.141",
+            "addr": "57.144.64.141",
             "asn": 32934
           },
           {
-            "addr": "2a03:2880:f386:8d:face:b00c:0:2",
+            "addr": "2a03:2880:f31a:8d:face:b00c:0:2",
             "country": "IE",
             "asn": 32934
           }
@@ -27360,5 +27347,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37312
+  "multi_category_domains": 37311
 }
