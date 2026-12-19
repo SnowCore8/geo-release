@@ -5052,20 +5052,6 @@
         ]
       },
       {
-        "value": "0576qq.com",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "122.226.163.158",
-            "country": "CN",
-            "asn": 136190,
-            "tags": [
-              "china-announced"
-            ]
-          }
-        ]
-      },
-      {
         "value": "0577-it.com",
         "type": "domain",
         "ips": [
@@ -8050,6 +8036,21 @@
             ]
           }
         ]
+      },
+      {
+        "value": "09527.xin",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "39.100.90.95",
+            "country": "CN",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
       }
     ],
     "geolocation-!cn": [
@@ -25929,12 +25930,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.197.110",
+            "addr": "142.250.198.174",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:812::200e",
+            "addr": "2404:6800:4005:805::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -27359,5 +27360,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37299
+  "multi_category_domains": 37312
 }
