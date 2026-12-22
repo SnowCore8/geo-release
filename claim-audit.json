@@ -23890,12 +23890,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "142.250.198.174",
+            "addr": "142.250.197.46",
             "country": "US",
             "asn": 15169
           },
           {
-            "addr": "2404:6800:4005:805::200e",
+            "addr": "2404:6800:4005:81f::200e",
             "country": "AU",
             "asn": 15169
           }
@@ -25012,17 +25012,17 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "16.16.154.112",
+            "addr": "3.12.101.129",
             "country": "US",
             "asn": 16509
           },
           {
-            "addr": "56.228.157.225",
+            "addr": "3.21.110.41",
             "country": "US",
             "asn": 16509
           },
           {
-            "addr": "56.228.167.163",
+            "addr": "13.185.239.85",
             "country": "US",
             "asn": 16509
           }
@@ -27961,5 +27961,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37655
+  "multi_category_domains": 37669
 }
