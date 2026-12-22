@@ -4695,9 +4695,9 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "175.6.241.167",
+            "addr": "220.181.167.177",
             "country": "CN",
-            "asn": 63838,
+            "asn": 23724,
             "tags": [
               "china-announced"
             ]
@@ -27961,5 +27961,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37669
+  "multi_category_domains": 37680
 }
