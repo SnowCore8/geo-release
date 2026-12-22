@@ -57,8 +57,8 @@
         "bytes": 10826
       },
       "local:manual/mihomo-match.txt": {
-        "sha256": "7dcac838daa0b3351d38fcb051d302f3149f3c20d13847d3b58d4227bcf36ec6",
-        "bytes": 55864
+        "sha256": "2aaf69f59b84d897bd2fbc5c8b8d404f52f6561d422fa30c8ce75eb48bd7abe8",
+        "bytes": 55896
       },
       "rir:afrinic": {
         "sha256": "26a9e8c8788210e412aadaf305f263fe63880cbed81b7253c76cb7c0c992d3bf",
@@ -87,16 +87,16 @@
     },
     "resolution": {
       "schema": 1,
-      "sha256": "e8b74aab8108517627a23c22d21ecc3c5434281b3cb0eb8da307119b0f1d8c21",
-      "total": 144487,
-      "ok": 108146,
-      "missing": 36341
+      "sha256": "5e368379bb5254bb085584ee03d4b9dee00db5bfdc4cfcb7c1d10207ae91bc5a",
+      "total": 144517,
+      "ok": 108327,
+      "missing": 36190
     },
     "probe": {
       "schema": 1,
-      "sha256": "818add07784518cf30d6de8c3e15a5b14b3acf2153650f55462fe3bb06d52ca6",
-      "total": 52154,
-      "ok": 52154,
+      "sha256": "2661dbfb9abda8231729a95045cb88868e96c37fd5abb3403d08c68904dd481a",
+      "total": 52216,
+      "ok": 52216,
       "missing": 0
     }
   },
@@ -114,28 +114,28 @@
     },
     "geosite": {
       "cn": {
-        "entities": 88678,
+        "entities": 88757,
         "by_type": {
-          "domain": 88315,
+          "domain": 88394,
           "full": 363
         },
-        "dead_removed": 21
+        "dead_removed": 25
       },
       "geolocation-!cn": {
-        "entities": 46169,
+        "entities": 46217,
         "by_type": {
-          "domain": 45752,
-          "full": 417
+          "domain": 45796,
+          "full": 421
         },
-        "dead_removed": 19
+        "dead_removed": 22
       },
       "gfw": {
-        "entities": 6012,
+        "entities": 6010,
         "by_type": {
-          "domain": 5958,
+          "domain": 5956,
           "full": 54
         },
-        "dead_removed": 18
+        "dead_removed": 19
       },
       "private": {
         "entities": 6,
@@ -158,8 +158,8 @@
     },
     "claim-audit.json": {
       "kind": "audit",
-      "bytes": 581439,
-      "sha256": "f3fbe6e67d3fb85f16b15739c6aef958852bc9d39dfe649aa76886b04f74dce6"
+      "bytes": 599781,
+      "sha256": "f059769d9e78387548fbca6ae3fc40050612a869f23124f08a547037748f07f7"
     },
     "geoip-cn.mrs": {
       "kind": "mrs",
@@ -209,39 +209,39 @@
     },
     "geosite-cn.mrs": {
       "kind": "mrs",
-      "bytes": 470624,
-      "sha256": "bda0e23c7a8dd95a1dcb8823f562b65b67d76b4f80814964fc99f2265ad50bf0",
-      "entries": 88678
+      "bytes": 470490,
+      "sha256": "34ecb26fdb6c42eedca417e7a013cd8d67b12a43dc58165d96c06de7cbfd084e",
+      "entries": 88757
     },
     "geosite-cn.srs": {
       "kind": "srs",
-      "bytes": 382859,
-      "sha256": "3719f9998b0547018873797d903eb899c040dcddc0374616f668b3d25d14bce9",
-      "entries": 88678
+      "bytes": 383074,
+      "sha256": "1aa4448dce5cbe16afad7905e018a41bffdaf572dd353ca0fea74b8c82f85e89",
+      "entries": 88757
     },
     "geosite-geolocation-!cn.mrs": {
       "kind": "mrs",
-      "bytes": 287265,
-      "sha256": "5ecbf4a80401b1f100229610de24175b410e8a59c2c71af74457a6816e3f5945",
-      "entries": 46169
+      "bytes": 287813,
+      "sha256": "d9d75c7d159bf315b2a3978bc214910a36f0e08bec2b2e854f569bb0c8a5100c",
+      "entries": 46217
     },
     "geosite-geolocation-!cn.srs": {
       "kind": "srs",
-      "bytes": 242354,
-      "sha256": "31074a54d3034b40ec942ff696212d787ed3c3311918d63b2f8a2f48555ed2a2",
-      "entries": 46169
+      "bytes": 242661,
+      "sha256": "50cb63e30efadeeacde40f3c4c04cb5dc421e5e60d6ca0f25ee010152be9b4c9",
+      "entries": 46217
     },
     "geosite-gfw.mrs": {
       "kind": "mrs",
-      "bytes": 48288,
-      "sha256": "1df18425c3ae74047a4970117d1431b1a546dc2f140930681a274a36efb54c89",
-      "entries": 6012
+      "bytes": 48516,
+      "sha256": "600ac25d7b3baa0ef90ddebd91e0b27cd301f63db4fdf81ae2a17ad7a94ff312",
+      "entries": 6010
     },
     "geosite-gfw.srs": {
       "kind": "srs",
-      "bytes": 41361,
-      "sha256": "742651c692cb05abb0bdf060e3652a5ecd8cd5e49f7ef422c2cd4d6cf6c195a7",
-      "entries": 6012
+      "bytes": 41375,
+      "sha256": "652e0a7d1d623aec4ddd7ceee7b440a3dc424080d320c1fb243747ef5ab694f9",
+      "entries": 6010
     },
     "geosite-private.mrs": {
       "kind": "mrs",
@@ -257,70 +257,88 @@
     },
     "geosite.dat": {
       "kind": "dat-geosite",
-      "bytes": 2590974,
-      "sha256": "c4efec308037348b70cd7270feba468c151171793fd93a30aab158b371520f24",
+      "bytes": 2593366,
+      "sha256": "beeb63e8391fadc48b09cdf38392a063cd159b375ef4145839f8632d6c717e2d",
       "categories": {
-        "cn": 88678,
-        "geolocation-!cn": 46169,
-        "gfw": 6012,
+        "cn": 88757,
+        "geolocation-!cn": 46217,
+        "gfw": 6010,
         "private": 6
       }
     }
   },
   "warnings": [
-    "augment:loyalsoldier-gfw: download failed (rename /mnt/disk/mihomo/workflows/.cache/augment-df76f996398bab01.bin.download /mnt/disk/mihomo/workflows/.cache/augment-df76f996398bab01.bin: no such file or directory), keeping cached augment-df76f996398bab01.bin",
-    "augment:loyalsoldier-gfw: mirror https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat failed: rename /mnt/disk/mihomo/workflows/.cache/augment-df76f996398bab01.bin.download /mnt/disk/mihomo/workflows/.cache/augment-df76f996398bab01.bin: no such file or directory",
-    "resolve: refreshed 5000 of 5000 queued domains (3810 deferred)",
-    "rir:apnic: mirror https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest failed: http 429 Too Many Requests"
+    "asn:v4: download failed (Get \"https://iptoasn.com/data/ip2asn-v4.tsv.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached ip2asn-v4.tsv.gz",
+    "asn:v4: mirror https://iptoasn.com/data/ip2asn-v4.tsv.gz failed: Get \"https://iptoasn.com/data/ip2asn-v4.tsv.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "asn:v6: download failed (Get \"https://iptoasn.com/data/ip2asn-v6.tsv.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached ip2asn-v6.tsv.gz",
+    "asn:v6: mirror https://iptoasn.com/data/ip2asn-v6.tsv.gz failed: Get \"https://iptoasn.com/data/ip2asn-v6.tsv.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "augment:dnsmasq-china: download failed (Get \"https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached augment-5be52bab3ebd510f.bin",
+    "augment:dnsmasq-china: mirror https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf failed: Get \"https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "augment:loyalsoldier-cn: download failed (Get \"https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached augment-df76f996398bab01.bin",
+    "augment:loyalsoldier-cn: mirror https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat failed: Get \"https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "augment:loyalsoldier-gfw: download failed (Get \"https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached augment-df76f996398bab01.bin",
+    "augment:loyalsoldier-gfw: mirror https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat failed: Get \"https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "augment:operator-ip: download failed (Get \"https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached augment-4fd3b93b1e313b80.bin",
+    "augment:operator-ip: mirror https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt failed: Get \"https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "gfwlist: download failed (Get \"https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached gfwlist.txt",
+    "gfwlist: mirror https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt failed: Get \"https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "resolve: refreshed 5000 of 5000 queued domains (29113 deferred)",
+    "rir:afrinic: download failed (Get \"https://ftp.lacnic.net/pub/stats/afrinic/delegated-afrinic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-afrinic-latest",
+    "rir:afrinic: mirror https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-latest failed: Get \"https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:afrinic: mirror https://ftp.arin.net/pub/stats/afrinic/delegated-afrinic-latest failed: Get \"https://ftp.arin.net/pub/stats/afrinic/delegated-afrinic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:afrinic: mirror https://ftp.lacnic.net/pub/stats/afrinic/delegated-afrinic-latest failed: Get \"https://ftp.lacnic.net/pub/stats/afrinic/delegated-afrinic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:afrinic: mirror https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-latest failed: Get \"https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:apnic: download failed (Get \"https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-apnic-latest",
+    "rir:apnic: mirror https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:apnic: mirror https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.arin.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:apnic: mirror https://ftp.ripe.net/pub/stats/apnic/delegated-apnic-latest failed: Get \"https://ftp.ripe.net/pub/stats/apnic/delegated-apnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:arin: download failed (Get \"https://ftp.lacnic.net/pub/stats/arin/delegated-arin-extended-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-arin-extended-latest",
+    "rir:arin: mirror https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest failed: Get \"https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:arin: mirror https://ftp.lacnic.net/pub/stats/arin/delegated-arin-extended-latest failed: Get \"https://ftp.lacnic.net/pub/stats/arin/delegated-arin-extended-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:arin: mirror https://ftp.ripe.net/pub/stats/arin/delegated-arin-extended-latest failed: Get \"https://ftp.ripe.net/pub/stats/arin/delegated-arin-extended-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:lacnic: download failed (Get \"https://ftp.ripe.net/pub/stats/lacnic/delegated-lacnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-lacnic-latest",
+    "rir:lacnic: mirror https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-latest failed: Get \"https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:lacnic: mirror https://ftp.ripe.net/pub/stats/lacnic/delegated-lacnic-latest failed: Get \"https://ftp.ripe.net/pub/stats/lacnic/delegated-lacnic-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:ripe: download failed (Get \"https://ftp.arin.net/pub/stats/ripencc/delegated-ripencc-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached delegated-ripencc-latest",
+    "rir:ripe: mirror https://ftp.arin.net/pub/stats/ripencc/delegated-ripencc-latest failed: Get \"https://ftp.arin.net/pub/stats/ripencc/delegated-ripencc-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "rir:ripe: mirror https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest failed: Get \"https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de",
+    "v2fly: download failed (Get \"https://github.com/v2fly/domain-list-community/archive/refs/heads/master.tar.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de), keeping cached master.tar.gz",
+    "v2fly: mirror https://github.com/v2fly/domain-list-community/archive/refs/heads/master.tar.gz failed: Get \"https://github.com/v2fly/domain-list-community/archive/refs/heads/master.tar.gz\": egress: subscription unavailable: subscription: fetch failed: Get \"https://wgydq3.graftinversion.de/subscribe?token=fe6f62545ab74d15aa94919b2d62e3d7\": egress: no host lookup installed for wgydq3.graftinversion.de"
   ],
   "journal": {
     "category": {
       "geoip:cn": 7688,
       "geoip:geolocation-!cn": 96523,
       "geoip:private": 18,
-      "geosite:cn": 88678,
-      "geosite:geolocation-!cn": 46169,
-      "geosite:gfw": 6012,
+      "geosite:cn": 88757,
+      "geosite:geolocation-!cn": 46217,
+      "geosite:gfw": 6010,
       "geosite:private": 6
     },
     "claim": {
       "geoip:cn": 7688,
       "geoip:geolocation-!cn": 96523,
       "geoip:private": 18,
-      "geosite:cn": 89915,
-      "geosite:geolocation-!cn": 47639,
-      "geosite:gfw": 6337,
+      "geosite:cn": 90002,
+      "geosite:geolocation-!cn": 47685,
+      "geosite:gfw": 6336,
       "geosite:private": 6,
-      "multi_category": 37557,
+      "multi_category": 37588,
       "unresolvable": 161
     },
     "dead": {
-      "candidates": 141367,
-      "derived": 1944,
-      "geosite:cn": 21,
-      "geosite:geolocation-!cn": 19,
-      "geosite:gfw": 18,
+      "candidates": 141368,
+      "derived": 2111,
+      "geosite:cn": 25,
+      "geosite:geolocation-!cn": 22,
+      "geosite:gfw": 19,
       "protected": 1,
-      "unknown": 33049
-    },
-    "fetch": {
-      "asn:v4": 1,
-      "asn:v6": 1,
-      "augment:dnsmasq-china": 1,
-      "augment:loyalsoldier-cn": 1,
-      "augment:operator-ip": 1,
-      "gfwlist": 1,
-      "rir:afrinic": 1,
-      "rir:apnic": 1,
-      "rir:arin": 1,
-      "rir:lacnic": 1,
-      "rir:ripe": 1,
-      "v2fly": 1
+      "unknown": 32737
     },
     "reach": {
-      "blocked": 6901,
-      "direct_ok": 32442,
-      "tested": 904
+      "blocked": 6900,
+      "direct_ok": 32471,
+      "tested": 650
     },
     "registry": {
       "asns": 86901,
@@ -328,9 +346,9 @@
       "tags": 2
     },
     "resolve": {
-      "candidates": 141367,
-      "deferred": 3810,
-      "fresh_skipped": 132557,
+      "candidates": 141368,
+      "deferred": 29113,
+      "fresh_skipped": 107255,
       "queued": 5000,
       "updated": 5000
     },
@@ -342,14 +360,14 @@
       "augment:loyalsoldier-gfw": 4474,
       "augment:operator-ip": 4110,
       "builtin:private": 25,
-      "domains": 141631,
+      "domains": 141632,
       "gfwlist": 4422,
       "local:manual/geoip-dual.txt": 6,
       "local:manual/geosite-cn.txt": 261,
       "local:manual/geosite-dual.txt": 10,
       "local:manual/geosite-gfw.txt": 6,
       "local:manual/geosite-proxy.txt": 548,
-      "local:manual/mihomo-match.txt": 2062,
+      "local:manual/mihomo-match.txt": 2063,
       "prefix_records": 1046267,
       "rir:afrinic": 7257,
       "rir:apnic": 76002,
