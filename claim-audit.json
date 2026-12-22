@@ -7065,6 +7065,16 @@
       {
         "value": "0772fang.com",
         "type": "domain",
+        "ips": [
+          {
+            "addr": "8.129.39.129",
+            "country": "SG",
+            "asn": 37963,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
         "reach": "direct"
       },
       {
@@ -10820,6 +10830,21 @@
             "addr": "81.71.135.153",
             "country": "CN",
             "asn": 45090,
+            "tags": [
+              "china-announced"
+            ]
+          }
+        ],
+        "reach": "direct"
+      },
+      {
+        "value": "0772fang.com",
+        "type": "domain",
+        "ips": [
+          {
+            "addr": "8.129.39.129",
+            "country": "SG",
+            "asn": 37963,
             "tags": [
               "china-announced"
             ]
@@ -15066,7 +15091,12 @@
         "type": "domain",
         "ips": [
           {
-            "addr": "23.136.252.27",
+            "addr": "23.136.252.9",
+            "country": "US",
+            "asn": 402139
+          },
+          {
+            "addr": "23.136.252.18",
             "country": "US",
             "asn": 402139
           }
@@ -16785,18 +16815,6 @@
           }
         ],
         "reach": "direct"
-      },
-      {
-        "value": "1337x.is",
-        "type": "domain",
-        "ips": [
-          {
-            "addr": "103.224.182.253",
-            "country": "AU",
-            "asn": 133618
-          }
-        ],
-        "reach": "blocked"
       }
     ],
     "gfw": [
@@ -24716,6 +24734,11 @@
         "reach": "blocked"
       },
       {
+        "value": "airuniversity.af.edu",
+        "type": "domain",
+        "reach": "blocked"
+      },
+      {
         "value": "aisandbox-pa.googleapis.com",
         "type": "domain",
         "ips": [
@@ -27368,23 +27391,6 @@
           }
         ],
         "reach": "blocked"
-      },
-      {
-        "value": "app-measurement-cn.com",
-        "type": "full",
-        "ips": [
-          {
-            "addr": "64.233.188.110",
-            "country": "US",
-            "asn": 15169
-          },
-          {
-            "addr": "2404:6800:4008:c03::6e",
-            "country": "AU",
-            "asn": 15169
-          }
-        ],
-        "reach": "blocked"
       }
     ],
     "private": [
@@ -28009,5 +28015,5 @@
   },
   "unresolved": 0,
   "unresolvable": 161,
-  "multi_category_domains": 37611
+  "multi_category_domains": 37621
 }
